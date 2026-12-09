@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>🌸 LUMINARA 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden;height:100%}
+body{font-family:'Tajawal','Amiri',serif;background:linear-gradient(135deg,#FAF0E6 0%,#F5E6D3 50%,#E8D5B7 100%);min-height:100vh;color:#3a2418;position:relative}
+body::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background-image:radial-gradient(circle at 20% 30%,rgba(212,175,55,0.08) 0%,transparent 50%),radial-gradient(circle at 80% 70%,rgba(114,47,55,0.06) 0%,transparent 50%);pointer-events:none;z-index:0}
+.gold-particles{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:0;overflow:hidden}
+.gold-particle{position:absolute;width:4px;height:4px;background:radial-gradient(circle,#FFD700,#D4AF37);border-radius:50%;animation:floatUp 8s infinite;opacity:0}
+@keyframes floatUp{0%{transform:translateY(100vh) scale(0);opacity:0}20%{opacity:1}80%{opacity:0.8}100%{transform:translateY(-100px) scale(1);opacity:0}}
+.page{display:none;min-height:100vh;position:relative;z-index:1;padding-bottom:70px}
+.page.active{display:block;animation:pageIn .6s cubic-bezier(.4,0,.2,1)}
+@keyframes pageIn{from{opacity:0;transform:translateY(30px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.telegram-link{position:fixed;top:12px;left:12px;z-index:999;display:flex;align-items:center;gap:6px;background:linear-gradient(135deg,#D4AF37,#B8941F);color:#3a2418;text-decoration:none;padding:8px 14px;border-radius:25px;font-size:12px;font-weight:700;box-shadow:0 4px 15px rgba(212,175,55,0.4),0 0 20px rgba(212,175,55,0.2);border:2px solid #FAF0E6;transition:all .3s;animation:tgPulse 2s infinite alternate}
+.telegram-link:hover{transform:scale(1.08);box-shadow:0 6px 25px rgba(212,175,55,0.7)}
+.telegram-link svg{width:18px;height:18px;fill:#3a2418}
+@keyframes tgPulse{from{box-shadow:0 4px 15px rgba(212,175,55,0.4),0 0 10px rgba(212,175,55,0.1)}to{box-shadow:0 4px 25px rgba(212,175,55,0.7),0 0 25px rgba(212,175,55,0.4)}}
+#welcomePage{display:none;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:20px;text-align:center;background:radial-gradient(ellipse at center bottom,#2d1810 0%,#1a0f0a 70%,#0a0604 100%);position:relative;overflow:hidden}
+#welcomePage{display:none;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:10px;text-align:center;background:radial-gradient(ellipse at center bottom,#2d1810 0%,#1a0f0a 70%,#0a0604 100%);position:relative;overflow:hidden}
+#welcomePage.active{display:flex !important}
+.stars-bg{position:absolute;top:0;left:0;right:0;bottom:0;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:twinkle 3s infinite}
+@keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+.minaret-container{position:relative;width:120px;height:220px;margin-bottom:5px;perspective:1000px}
+.minaret{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:50px;height:180px;background:linear-gradient(90deg,#8B6F47 0%,#C9A961 30%,#E8D5A8 50%,#C9A961 70%,#8B6F47 100%);clip-path:polygon(30% 0%,70% 0%,85% 100%,15% 100%);box-shadow:inset -10px 0 20px rgba(0,0,0,.3),0 0 30px rgba(212,175,55,0.2);transform-style:preserve-3d}
+.minaret::before{content:'';position:absolute;top:-25px;left:50%;transform:translateX(-50%);width:30px;height:25px;background:linear-gradient(90deg,#8B6F47,#C9A961,#8B6F47);border-radius:50% 50% 20% 20%;box-shadow:0 5px 15px rgba(0,0,0,.3)}
+.minaret::after{content:'';position:absolute;top:-35px;left:50%;transform:translateX(-50%);width:6px;height:15px;background:#C9A961}
+.minaret-top{position:absolute;top:-45px;left:50%;transform:translateX(-50%);width:10px;height:10px;background:radial-gradient(circle,#FFD700,#D4AF37);border-radius:50%;box-shadow:0 0 20px #D4AF37,0 0 40px #D4AF37,0 0 60px #FFA500;animation:glow 2s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 20px #D4AF37,0 0 40px #D4AF37;transform:translateX(-50%) scale(1)}50%{box-shadow:0 0 30px #FFD700,0 0 60px #FFD700,0 0 80px #FFA500;transform:translateX(-50%) scale(1.3)}}
+.light-beam{position:absolute;top:-45px;left:50%;transform:translateX(-50%);width:200px;height:200px;background:radial-gradient(circle,rgba(255,215,0,0.5) 0%,rgba(255,215,0,0.15) 30%,transparent 70%);border-radius:50%;animation:pulse 3s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{0%,100%{opacity:.7;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.4)}}
+.light-rays{position:absolute;top:-45px;left:50%;transform:translateX(-50%);width:250px;height:250px;pointer-events:none}
+.ray{position:absolute;top:50%;left:50%;width:2px;height:100px;background:linear-gradient(to top,rgba(255,215,0,0.7),transparent);transform-origin:bottom center;animation:rayRotate 10s linear infinite}
+@keyframes rayRotate{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.welcome-title{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:#D4AF37;text-shadow:0 0 20px rgba(212,175,55,0.5),2px 2px 4px rgba(0,0,0,0.5);margin-bottom:5px;letter-spacing:4px;animation:titleGlow 2s ease-in-out infinite alternate}
+@keyframes titleGlow{from{text-shadow:0 0 20px rgba(212,175,55,0.5),2px 2px 4px rgba(0,0,0,0.5)}to{text-shadow:0 0 30px rgba(255,215,0,0.8),0 0 40px rgba(212,175,55,0.4),2px 2px 4px rgba(0,0,0,0.5)}}
+.welcome-subtitle{font-family:'Amiri',serif;font-size:16px;color:#E8D5A8;margin-bottom:10px;font-style:italic}
+.welcome-desc{color:#C9A961;font-size:14px;margin-bottom:15px;max-width:300px;line-height:1.5}
+.start-btn{background:linear-gradient(135deg,#722F37 0%,#8B3A42 50%,#722F37 100%);color:#FFFFFF;border:3px solid #FFD700;padding:18px 50px;font-size:22px;font-weight:900;border-radius:50px;cursor:pointer;font-family:'Tajawal',sans-serif;box-shadow:0 10px 40px rgba(212,175,55,0.6),0 0 60px rgba(212,175,55,0.4),inset 0 1px 0 rgba(255,255,255,0.3);transition:all .3s;position:relative;overflow:hidden;margin-top:10px;letter-spacing:2px;z-index:10;animation:startBtnPulse 2s infinite alternate}
+.start-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,215,0,0.5),transparent);transition:left .6s}
+.start-btn:hover::before{left:100%}
+.start-btn:hover{transform:translateY(-5px) scale(1.08);box-shadow:0 15px 50px rgba(212,175,55,0.8),0 0 80px rgba(255,215,0,0.6);border-color:#FFF}
+.start-btn:active{transform:translateY(-2px) scale(1.02)}
+@keyframes startBtnPulse{0%{transform:scale(1);box-shadow:0 10px 40px rgba(212,175,55,0.6),0 0 60px rgba(212,175,55,0.4)}100%{transform:scale(1.05);box-shadow:0 15px 50px rgba(212,175,55,0.9),0 0 90px rgba(255,215,0,0.7)}}
+.page-header{text-align:center;padding:25px 15px 20px;border-bottom:2px solid rgba(212,175,55,0.3);margin-bottom:20px;background:linear-gradient(180deg,rgba(250,240,230,0.5),transparent)}
+.page-header h1{font-family:'Playfair Display',serif;color:#722F37;font-size:26px;margin-bottom:8px}
+.page-header .ornament{color:#D4AF37;font-size:18px;letter-spacing:10px}
+.category-card{background:linear-gradient(135deg,#FFFFFF 0%,#FAF0E6 100%);border:2px solid #D4AF37;border-radius:15px;padding:22px 18px;margin:12px 15px;cursor:pointer;position:relative;overflow:hidden;box-shadow:0 5px 15px rgba(114,47,55,0.12);transition:all .3s}
+.category-card::before{content:'';position:absolute;top:0;right:0;width:5px;height:100%;background:linear-gradient(180deg,#D4AF37,#722F37)}
+.category-card:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(114,47,55,0.22);border-color:#722F37}
+.category-icon{display:inline-block;font-size:28px;margin-left:12px;vertical-align:middle}
+.category-name{display:inline-block;vertical-align:middle;font-size:17px;font-weight:700;color:#3a2418;font-family:'Amiri',serif}
+.category-arrow{float:left;color:#D4AF37;font-size:22px;margin-top:6px}
+.category-count{display:block;font-size:12px;color:#8B6F47;margin-top:5px;font-family:'Tajawal',sans-serif}
+.progress-container{position:sticky;top:0;z-index:100;background:linear-gradient(135deg,#722F37 0%,#8B3A42 100%);padding:10px 15px;box-shadow:0 3px 10px rgba(0,0,0,0.2);border-bottom:2px solid #D4AF37}
+.progress-bar-bg{background:rgba(0,0,0,0.3);border-radius:10px;height:8px;overflow:hidden;margin-top:8px}
+.progress-bar-fill{height:100%;background:linear-gradient(90deg,#D4AF37,#FFD700);border-radius:10px;transition:width .5s ease;width:0%}
+.progress-text{color:#D4AF37;font-size:13px;text-align:center;font-weight:700}
+.quiz-title{font-family:'Amiri',serif;font-size:17px;text-align:center;color:#D4AF37;margin-bottom:5px}
+.stats-bar{display:flex;justify-content:space-around;background:rgba(0,0,0,0.2);border-radius:10px;padding:8px 5px;font-size:13px;margin-top:8px}
+.stat{text-align:center;flex:1}
+.stat-label{font-size:11px;opacity:.8;display:block}
+.stat-value{font-size:16px;font-weight:700;color:#D4AF37;display:block;margin-top:2px}
+.question-card{background:#FFFFFF;border-right:5px solid #D4AF37;border-radius:12px;padding:18px 15px;margin:15px;box-shadow:0 3px 10px rgba(114,47,55,0.1);position:relative;transition:all .3s}
+.question-card.answered-correct{border-right-color:#2E7D32;background:linear-gradient(135deg,#FFFFFF 0%,#F1F8E9 100%)}
+.question-card.answered-wrong{border-right-color:#C62828;background:linear-gradient(135deg,#FFFFFF 0%,#FFEBEE 100%)}
+.q-number{display:inline-block;background:linear-gradient(135deg,#D4AF37,#B8941F);color:#3a2418;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;font-weight:700;font-size:14px;margin-left:10px;flex-shrink:0}
+.q-text{display:inline;font-size:15px;font-weight:700;color:#3a2418;line-height:1.7}
+.options-list{list-style:none;margin-top:12px}
+.option{background:#FAF0E6;border:2px solid #E8D5B7;border-radius:10px;padding:12px 15px;margin-bottom:8px;cursor:pointer;font-size:14px;color:#3a2418;transition:all .2s;position:relative}
+.option:hover{background:#F5E6D3;border-color:#D4AF37}
+.option.correct{background:linear-gradient(135deg,#C8E6C9,#A5D6A7);border-color:#2E7D32;color:#1B5E20;font-weight:700}
+.option.wrong{background:linear-gradient(135deg,#FFCDD2,#EF9A9A);border-color:#C62828;color:#B71C1C}
+.option.disabled{pointer-events:none;opacity:.85}
+@keyframes shake{0%,100%{transform:translateX(0)}10%,30%,50%,70%,90%{transform:translateX(-5px)}20%,40%,60%,80%{transform:translateX(5px)}}
+.shake{animation:shake .5s}
+.celebration-3d{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:500;overflow:hidden;perspective:1000px}
+.celeb-item{position:absolute;font-size:30px;opacity:0;transform-style:preserve-3d;will-change:transform,opacity}
+@keyframes explodeUp{0%{transform:translateY(100vh) translateZ(-100px) rotate(0deg) scale(0.2);opacity:0}10%{opacity:1;transform:translateY(80vh) translateZ(0) rotate(45deg) scale(1)}50%{opacity:1;transform:translateY(40vh) translateZ(50px) rotate(180deg) scale(1.1)}100%{transform:translateY(-150px) translateZ(150px) rotate(360deg) scale(0.6);opacity:0}}
+@keyframes flowSide{0%{transform:translateX(-100px) translateY(100vh) rotate(0deg) scale(0.3);opacity:0}15%{opacity:0.9;transform:translateX(0) translateY(70vh) rotate(90deg) scale(1)}50%{opacity:1;transform:translateX(30px) translateY(40vh) rotate(200deg) scale(1.05)}100%{transform:translateX(-20px) translateY(-100px) rotate(400deg) scale(0.5);opacity:0}}
+@keyframes floatGentle{0%{transform:translateY(110vh) translateX(0) rotate(0deg) scale(0.4);opacity:0}20%{opacity:0.85;transform:translateY(80vh) translateX(20px) rotate(60deg) scale(1)}50%{opacity:1;transform:translateY(50vh) translateX(-15px) rotate(180deg) scale(1.1)}80%{opacity:0.7;transform:translateY(20vh) translateX(25px) rotate(300deg) scale(0.9)}100%{transform:translateY(-80px) translateX(0) rotate(360deg) scale(0.4);opacity:0}}
+.results-btn{display:block;margin:30px auto;background:linear-gradient(135deg,#D4AF37 0%,#B8941F 100%);color:#3a2418;border:none;padding:18px 40px;font-size:18px;font-weight:700;border-radius:50px;cursor:pointer;font-family:'Tajawal',sans-serif;box-shadow:0 5px 20px rgba(212,175,55,0.4);transition:all .3s}
+.results-btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(212,175,55,0.6)}
+.back-btn{position:fixed;bottom:20px;right:20px;background:linear-gradient(135deg,#722F37,#8B3A42);color:#D4AF37;border:2px solid #D4AF37;width:55px;height:55px;border-radius:50%;font-size:24px;cursor:pointer;z-index:200;box-shadow:0 5px 15px rgba(0,0,0,0.3);transition:all .3s;display:flex;align-items:center;justify-content:center}
+.back-btn:hover{transform:scale(1.1)}
+#resultsPage{padding:30px 20px 80px;text-align:center}
+.results-circle{width:200px;height:200px;margin:30px auto;border-radius:50%;background:conic-gradient(#D4AF37 var(--p,0%),#E8D5B7 0%);display:flex;align-items:center;justify-content:center;position:relative;box-shadow:0 10px 30px rgba(114,47,55,0.2)}
+.results-circle::before{content:'';position:absolute;width:170px;height:170px;border-radius:50%;background:#FAF0E6}
+.results-score{position:relative;z-index:1;font-family:'Playfair Display',serif;font-size:48px;font-weight:900;color:#722F37}
+.results-message{font-family:'Amiri',serif;font-size:20px;color:#3a2418;margin:20px 0;line-height:1.8;padding:0 10px}
+.results-details{background:#FFFFFF;border-radius:15px;padding:20px;margin:20px 0;border:2px solid #D4AF37}
+.detail-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #E8D5B7;font-size:16px}
+.detail-row:last-child{border-bottom:none}
+.detail-label{color:#722F37;font-weight:700}
+.detail-value{color:#3a2418;font-weight:700}
+.signature{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(135deg,#722F37,#8B3A42);color:#D4AF37;text-align:center;padding:12px;font-family:'Playfair Display',serif;font-size:15px;font-weight:700;border-top:2px solid #D4AF37;z-index:150;letter-spacing:2px;box-shadow:0 -3px 10px rgba(0,0,0,0.2)}
+.empty-section{background:linear-gradient(135deg,#FAF0E6,#F5E6D3);border:2px dashed #D4AF37;border-radius:15px;padding:30px 20px;margin:12px 15px;text-align:center;color:#8B6F47;font-family:'Amiri',serif;font-size:16px}
+.empty-section .empty-icon{font-size:40px;display:block;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="gold-particles" id="goldParticles"></div>
+<a href="https://t.me/Facult3y" target="_blank" class="telegram-link">
+<svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.781-.417-1.21.258-1.911.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.442-.751-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.015 3.333-1.386 4.025-1.627 4.477-1.635.099-.002.321.023.465.141.121.099.154.232.17.325.015.093.034.305.019.471z"/></svg>
+اضغط هنا للانضمام لجروبنا ✨
+</a>
+
+<div id="welcomePage" class="page active">
+<div class="stars-bg" id="starsBg"></div>
+<div class="minaret-container">
+<div class="light-rays" id="lightRays"></div>
+<div class="light-beam"></div>
+<div class="minaret"><div class="minaret-top"></div></div>
+</div>
+<div class="welcome-title">LUMINARA</div>
+<div class="welcome-subtitle">✦✦ 🌸✦✦</div>
+<div class="welcome-desc">أهلاً بك   <br> </div>
+<button class="start-btn" onclick="startJourney()">✦ ابدأ الرحلة ✦</button>
+<div class="signature">إعداد الــ 🌸 LUMINARA 🌸</div>
+</div>
+
+<div id="categoriesPage" class="page">
+<div class="page-header"><h1>📚 اختر القسم</h1><div class="ornament">✦ ❖ ✦</div></div>
+<div id="mainCategories"></div>
+<button class="back-btn" onclick="goBack()">↩</button>
+<div class="signature">إعداد الــ 🌸 LUMINARA 🌸</div>
+</div>
+
+<div id="subCategoriesPage" class="page">
+<div class="page-header"><h1 id="subPageTitle">الأقسام</h1><div class="ornament">✦ ❖ ✦</div></div>
+<div id="subCategoriesContainer"></div>
+<button class="back-btn" onclick="goBack()">↩</button>
+<div class="signature">إعداد الــ 🌸 LUMINARA 🌸</div>
+</div>
+
+<div id="quizPage" class="page">
+<div class="progress-container">
+<div class="quiz-title" id="quizTitle">المحاضرة</div>
+<div class="progress-text" id="progressText">0 / 0 — 0%</div>
+<div class="progress-bar-bg"><div class="progress-bar-fill" id="progressBar"></div></div>
+<div class="stats-bar">
+<div class="stat"><span class="stat-label">المتبقية</span><span class="stat-value" id="statRemaining">0</span></div>
+<div class="stat"><span class="stat-label">✓ الصح</span><span class="stat-value" id="statCorrect">0</span></div>
+<div class="stat"><span class="stat-label">✗ الخطأ</span><span class="stat-value" id="statWrong">0</span></div>
+</div>
+</div>
+<div id="questionsContainer"></div>
+<button class="results-btn" id="resultsBtn" style="display:none" onclick="showResults()">✦ اضغط لرؤية النتائج ✦</button>
+<button class="back-btn" onclick="goBack()">↩</button>
+<div class="signature">إعداد الــ 🌸 LUMINARA 🌸</div>
+</div>
+
+<div id="resultsPage" class="page">
+<div class="page-header"><h1>🏆 النتائج</h1><div class="ornament">✦ ❖ ✦</div></div>
+<div class="results-circle" id="resultsCircle"><div class="results-score" id="resultsScore">0%</div></div>
+<div class="results-message" id="resultsMessage"></div>
+<div class="results-details">
+<div class="detail-row"><span class="detail-label">إجمالي الأسئلة</span><span class="detail-value" id="resTotal">0</span></div>
+<div class="detail-row"><span class="detail-label">الإجابات الصحيحة</span><span class="detail-value" id="resCorrect">0</span></div>
+<div class="detail-row"><span class="detail-label">الإجابات الخاطئة</span><span class="detail-value" id="resWrong">0</span></div>
+<div class="detail-row"><span class="detail-label">النسبة المئوية</span><span class="detail-value" id="resPercent">0%</span></div>
+</div>
+<button class="results-btn" onclick="goBack()" style="background:linear-gradient(135deg,#722F37,#8B3A42);color:#D4AF37;border:2px solid #D4AF37">↩ العودة للأقسام</button>
+<div class="signature">إعداد الــ 🌸 LUMINARA 🌸</div>
+</div>
+
+<div class="celebration-3d" id="celebration3d"></div>
+
+<script>
+// ============================================
+// 📝 بيانات الأسئلة - ضيفي أسئلتك هنا
+// ============================================
+const questionData = {
+
+// ===== فاينلات =====
+finals_2026_t1: [
+{q:"What is the primary source of nutrition for a newborn during the first few months?",o:["Formula","Breast milk","Solid foods","Intravenous fluids"],a:1},
+{q:"What is the approximate stomach capacity of a newborn at birth?",o:["5 ml/kg","15 ml/kg","10 ml/kg","6 ml/kg"],a:3},
+{q:"When do neonates usually pass meconium?",o:["Within the first 12 hours","Within the first 24–48 hours","After 72 hours","Not until they start solid foods"],a:1},
+{q:"When a baby is bathed and not dried quickly, which mechanism causes heat loss?",o:["Radiation","Convection","Conduction","Evaporation"],a:3},
+{q:"Which action helps minimize radiation heat loss?",o:["Drying the baby quickly","Keeping baby away from cold walls/windows","Placing baby in an incubator","Wrapping baby in wet blanket"],a:1},
+{q:"A newborn placed on a cold metal scale without a blanket — which heat loss?",o:["Conduction","Convection","Evaporation","Radiation"],a:0},
+{q:"A nurse places a newborn under an air conditioning vent — which heat loss?",o:["Convection","Conduction","Radiation","Evaporation"],a:0},
+{q:"Common instruction for women starting COCPs?",o:["Take first pill on last day of menstruation","Use backup only after 3 months","Take the pill at the same time every day","Take every other day for first month"],a:2},
+{q:"Which contraceptive mimics natural progesterone & estrogen providing negative feedback?",o:["Combined Hormonal Contraceptives","Male Condom","Vasectomy","Copper IUD"],a:0},
+{q:"Non-contraceptive benefit of COCs?",o:["Immediate return to fertility","Protection against STIs","Decreased risk of Endometrial and Ovarian Cancers","Increased bone density"],a:2},
+{q:"Potential complication unique to IUD insertion?",o:["Uterine perforation","Permanent reduction in fertility","Deep Vein Thrombosis","Significant BP elevation"],a:0},
+{q:"LARC methods include:",o:["Condoms and Diaphragms","Oral Pills and Patch","IUDs and Contraceptive Implants","Natural Family Planning"],a:2},
+{q:"Normal symptom of pregnancy in first trimester?",o:["Dyspnea","Fetal movement","Palpation of fetal parts","Nausea"],a:3},
+{q:"Objectives of antenatal care?",o:["Ensure mother & fetus health","Prepare for labor & lactation","Early detection of complications","All of the above"],a:3},
+{q:"Danger signs of pregnancy EXCEPT:",o:["Persistent abdominal pain","Severe & persistent vomiting","Sudden gush of fluid","Severe constipation"],a:3},
+{q:"Pregnant uterus reaches umbilical level at:",o:["12 weeks","18 weeks","24 weeks","30 weeks"],a:2},
+{q:"Type of lochia expected at 5 days PP?",o:["Foul-smelling","Lochia serosa","Lochia alba","Lochia rubra"],a:1},
+{q:"If UMF is boggy during 4th stage of labor, nurse must:",o:["Check again after 30 min","Massage fundus firmly with open hand until firm","Grasp between palms & pinch forcefully","Turn patient on abdomen"],a:1},
+{q:"Normal physiological response in early postpartum?",o:["Urinary urgency","Rapid diuresis","Decrease in BP","Increase GI motility"],a:1},
+{q:"Shortness of breath in late 3rd trimester explained by:",o:["Fetus using more oxygen","Fundus high pushing diaphragm upwards","Allergic reaction","Complication of pregnancy"],a:1},
+{q:"Postpartum temp 38°C at 4 hrs — most appropriate action?",o:["Give medication","Notify physician","Document findings","Increase hydration by encouraging oral fluids"],a:3},
+{q:"NOT a sign of placental separation?",o:["Sudden gush of blood","Lengthening of cord","Impulse umbilical cord","Increased uterine contractions"],a:2},
+{q:"Signs of maternal distress EXCEPT:",o:["Flushing of face","Elevating pulse rate","Negative ketone bodies in urine","Epigastric pain"],a:2},
+{q:"Encourage urination 2-3 hrs in 1st stage EXCEPT:",o:["Imped descent","Increased bladder tone after birth","Decreased bladder tone","Inhibits uterine contraction"],a:1},
+{q:"Preferred maternal positions in 1st stage EXCEPT:",o:["Supine and sitting position","Squatting","Walking","Side-lying"],a:0},
+{q:"Signs of fetal distress EXCEPT:",o:["Bradycardia","Meconium in cephalic presentation","Caput succedaneum","Meconium in breech presentation"],a:3},
+{q:"Active management of 3rd stage includes all EXCEPT:",o:["Controlled cord traction","Uterine massage after delivery","Immediate oxytocin","Waiting for spontaneous separation >1 hr"],a:3},
+{q:"When should partograph be initiated?",o:["Cervix 2 cm dilated","At onset of active labour","After delivery of baby","After delivery of placenta"],a:1},
+{q:"Fetal head not palpable abdominally, bulges perineum — best action?",o:["Episiotomy","Evaluate for assisted delivery","Cesarean section","Slow delivery of head between contractions"],a:3},
+{q:"Action line on partograph indicates:",o:["Time for cesarean","Threshold for intervention if no progress","Time for pain relief","Approximate time for placenta detachment"],a:1},
+{q:"Progress of labor assessed through all EXCEPT:",o:["Cervical dilatation","Descent of fetal head","Membranes and liquor","Uterine contractions"],a:2},
+{q:"Anatomical location of ovaries:",o:["In pelvic cavity","In abdominal cavity","Behind sacrum","Inside uterus"],a:0},
+{q:"Function of fallopian tube:",o:["Hormone secretion","Site of fertilization","Support uterus","Protect bladder"],a:1},
+{q:"Normal position of uterus:",o:["Retroverted","Retroflexed","Anteverted & Anteflexed","Transverse"],a:2},
+{q:"Part of pelvis forming pelvic outlet:",o:["Ilium","Pubis","Sacrum","Ischial tuberosities"],a:3},
+{q:"Layer that sheds during menstruation:",o:["Endometrium","Perimetrium","Myometrium","Serosa"],a:0},
+{q:"Definition of normal labor?",o:["Expulsion with medical induction","Expulsion through cesarean","Spontaneous expulsion of full-term fetus without complications","Expulsion of preterm fetus"],a:2},
+{q:"Normal presentation?",o:["Brow","Face","Breech","Vertex"],a:3},
+{q:"First stage latent phase duration in primigravida?",o:["2 hours","5 hours","8 hours","12 hours"],a:3},
+{q:"Hormone mainly responsible for uterine contractions?",o:["Oxytocin","Insulin","Progesterone","Thyroxine"],a:0},
+{q:"Biparietal diameter of fetal skull?",o:["8 cm","9.5 cm","11 cm","13.5 cm"],a:1},
+{q:"Sign indicating true labor pain?",o:["Irregular contractions","Pain relieved by rest","Progressive increase in strength & duration","Pain only in upper abdomen"],a:2},
+{q:"Part of uterus responsible for contractions during labor?",o:["Cervix","Upper uterine segment","Lower uterine segment","Bladder"],a:1},
+{q:"First cardinal movement of labor?",o:["Flexion","Internal rotation","Extension","Descent"],a:3},
+{q:"NOT one of the Four P's affecting labor?",o:["Passage","Passenger","Placenta","Power"],a:2},
+{q:"Cervical effacement means:",o:["Opening of cervix","Shortening and thinning of cervical canal","Baby descending into pelvis","Rupture of membranes"],a:1},
+{q:"Stage where maternal & fetal blood are exchanged?",o:["Conception","9 weeks gestation","32-34 weeks","Maternal and fetal blood are never exchanged"],a:3},
+{q:"Sequence of early development after fertilization:",o:["Zygote, morula, blastocyst","Oocyte, zygote, morula, blastocyst","Zygote, conceptus, blastocyst","Polar bodies, zygote, conceptus, blastocyst"],a:0},
+{q:"Early cell division of fertilized ovum produces:",o:["Morula","Trophoblast","Blastocyst","Zygote"],a:0},
+{q:"Union responsible for placenta formation?",o:["Amnion & chorion laeve","Chorionic frondosum & decidua basalis","Embryo & decidua capsularis","Decidua vera & chorion frondosum"],a:1},
+{q:"Implantation occurs approximately what time after fertilization?",o:["One day","Three days","Five days","Seven days"],a:3},
+{q:"Most fertile time in woman's cycle?",o:["Days 21-28","Days 1-6","Days 9-16","Days 6-9"],a:2},
+{q:"Phase when endometrium thickens?",o:["Secretory","Luteal","Ovulation","Proliferative"],a:3},
+{q:"Chief function of progesterone?",o:["Stimulation of follicles","Secondary male sex characteristics","Preparation of uterus to receive fertilized egg","Development of female reproductive system"],a:2},
+{q:"Symptom indicating about to ovulate:",o:["Decrease in BBT","Acne flareup","Thickening of cervical mucus","Thinning of cervical mucus"],a:3},
+{q:"Follicular phase occurs during:",o:["Days 7-14","Days 14-28","Days 1-6","Days 1-13"],a:3},
+{q:"Positive sign of pregnancy:",o:["Fetal movement felt by mother","Enlargement of uterus","Positive ultrasound","Positive pregnancy test"],a:2},
+{q:"Goodell's sign indicates:",o:["Fetal movement","Softening of the cervix","hCG in urine","Soft blowing sound"],a:1},
+{q:"Finding consistent with 2 months pregnancy:",o:["Weight gain 6-10 lbs & striae","Fullness of breast and urinary frequency","Braxton Hicks & quickening","Increased RR & ballottement"],a:1},
+{q:"Increased blood volume in pregnancy made up of:",o:["Plasma only","More plasma than erythroblasts","More erythrocytes than plasma","Erythrocytes only"],a:1},
+{q:"Physiological urinary finding in pregnancy:",o:["Sugar in urine in trace amounts","Transitory albuminuria","Nitrites in urine","Increased pus cells"],a:0},
+{q:"Quiescence of uterine smooth muscle explained by:",o:["Oxytocin inhibits contraction","Low blood flow","Prostaglandins inhibit","High progesterone suppresses contraction"],a:3},
+{q:"Quickening is:",o:["Irregular painless contractions","Soft blowing sound","Fetal movement felt by mother","Thinning of lower uterine segment"],a:2},
+{q:"Major cause of decreased residual volume in pregnancy?",o:["Increased RR","Increase vital capacity","Elevation of diaphragm","Estrogen & progesterone interactions"],a:2},
+{q:"Leukorrhea caused by increase of:",o:["Metabolic rates","Production of estrogen","Bartholin glands functioning","Sodium chloride supply"],a:1},
+{q:"ABG during typical pregnancy shows:",o:["Compensated metabolic acidosis","Metabolic alkalosis","Compensated respiratory alkalosis","Respiratory acidosis"],a:2},
+{q:"Excellent portal for microorganisms after 3rd stage:",o:["Placental attachment site","Fallopian tubes","Ovaries","Vaginal wall"],a:0},
+{q:"Portals for pathogens postpartum:",o:["Cervical & vaginal lacerations","Episiotomy site","Both A and B","None"],a:2},
+{q:"Infection of peritoneum postpartum called:",o:["Endometritis","Peritonitis","Salpingitis","Pelvic cellulitis"],a:1},
+{q:"PROM increases puerperal infection risk because:",o:["Increases preterm labor chance","Provides opportunity for pathogens to ascend","Weakens uterine muscles","Delays cervical dilation"],a:1}
+],
+finals_2025: [
+{q:"Structure carrying oxygenated blood from placenta to fetus?",o:["Umbilical arteries","Umbilical vein","Ductus venosus","Foramen ovale"],a:1},
+{q:"Shunt allowing blood to bypass liver in fetus?",o:["Ductus venosus","Foramen ovale","Ductus arteriosus","Ligamentum venosum"],a:0},
+{q:"Functional closure of ductus arteriosus occurs?",o:["1-2 hrs after birth","10-15 hrs after birth","2-3 weeks after birth","With clamping of cord"],a:1},
+{q:"Blood moves right to left atrium through which shunt?",o:["Umbilical artery","Foramen ovale","Umbilical vein","Pulmonary bypass"],a:1},
+{q:"Primary function of fetal lungs in utero?",o:["Gas exchange with maternal blood","Filled with fluid & high pulmonary vascular resistance","Ductus venosus","Production of surfactant"],a:1},
+{q:"NOT a fetal shunt diverting blood from lungs?",o:["Foramen ovale","Ductus arteriosus","Ductus venosus","Superior vena cava"],a:3},
+{q:"Most immediate change in CV system at birth?",o:["Increased SVR","Increased PVR","Increased blood flow to lungs","Ductus venosus closure"],a:2},
+{q:"Structure shunting blood from umbilical vein to IVC bypassing liver?",o:["Foramen ovale","Ductus arteriosus","Ductus venosus","Umbilical artery"],a:2},
+{q:"Heat loss when newborn near cold window?",o:["Evaporation","Conduction","Radiation","Convection"],a:2},
+{q:"Direct impact of climate change on pregnant women?",o:["Communicable disease migration","Increased air pollution → preterm birth & LBW","Discomfort from local changes","Loss of prenatal care"],a:1},
+{q:"Most common site of postpartum infection?",o:["Uterus (endometritis)","Peritoneum","Breast","Urinary tract"],a:0},
+{q:"Puerperal infection fever ≥38°C defined on:",o:["Any day postpartum","First 24 hrs only","Any day in first 10 days (excl. first 24h)","6 weeks postpartum"],a:2},
+{q:"Functional risk factor for postpartum infection?",o:["Cesarean section","Normal vaginal delivery","Early ambulation","Breastfeeding"],a:0},
+{q:"Common symptom of postpartum endometritis?",o:["Breast engorgement","Foul-smelling lochia","Constipation","Dyspnea"],a:1},
+{q:"Best preventive measure for puerperal sepsis?",o:["Bed rest","Strict hand hygiene","High-protein diet","Vitamin supplements"],a:1},
+{q:"NOT a risk factor for postpartum infection?",o:["Prolonged labor","PROM","Use of sterile instruments","Multiple vaginal exams"],a:2},
+{q:"Postpartum wound infection after cesarean presents with:",o:["Severe headache","Shortness of breath","Breast engorgement","Redness, swelling, pus at incision"],a:3},
+{q:"WHO recommends prophylactic antibiotics for:",o:["All vaginal births","Cesarean section","Every episiotomy","Breastfeeding women"],a:1},
+{q:"Common physiological change in postnatal period?",o:["Uterine involution","Increased blood volume","Rising estrogen","Increased bone density"],a:0},
+{q:"Primary focus of immediate postnatal care?",o:["Child immunization","Monitoring maternal recovery","Discharge planning","Nutritional counseling"],a:1},
+{q:"Sign to report immediately in postnatal period?",o:["Lochia serosa","Mild cramping","Foul-smelling discharge","Breast engorgement"],a:2},
+{q:"Term for vaginal discharge after childbirth?",o:["Amniotic fluid","Lochia","Colostrum"],a:1},
+{q:"Abnormal finding in 2nd trimester assessment?",o:["Discrepant fundal height","Braxton Hicks","FHR 180 BPM","Quickening"],a:0},
+{q:"Lowered Hb in normal pregnancy mainly due to:",o:["Low iron stores","Increased plasma volume"],a:1},
+{q:"Soft blowing sound corresponding to maternal pulse:",o:["Fetal souffle","Uterine souffle","Fetal heart rate","Funic souffle"],a:1},
+{q:"Consistent with 2 months pregnancy?",o:["Weight gain 6-10 lbs & striae","Fullness of breast & urinary frequency","Braxton Hicks & quickening","Increased RR & ballottement"],a:1},
+{q:"Woman at 32 wks dizzy during fundal measurement — initial response:",o:["Turn woman on left side","Breathe into paper bag","Assess BP & pulse","Raise legs"],a:0},
+{q:"Lab finding indicating increased seizure risk in preeclampsia?",o:["Hb 11 g/dL","Elevated liver enzymes (AST/ALT)","Platelet 200,000","Proteinuria 1+"],a:1},
+{q:"Purpose of magnesium sulfate in PIH?",o:["Lower BP","Prevent seizures","Block dopamine receptors"],a:1},
+{q:"Antidote for Magnesium Sulfate?",o:["Atenolol","Calcium carbonate","Oxytocin","Calcium gluconate"],a:3},
+{q:"HELLP syndrome characterized by all EXCEPT:",o:["Abnormal liver enzymes","Thrombocytopenia","Hemolysis","Abnormal weight loss"],a:3},
+{q:"Seizure prophylaxis during labor & postpartum?",o:["Magnesium sulfate","Valproic Acid","Phenobarbital","Carbamazepine"],a:0},
+{q:"Expected hematologic change in last trimester?",o:["Decrease WBC","Increase hematocrit","Increase blood volume","Decrease sedimentation rate"],a:2},
+{q:"Physiological urinary finding in pregnancy?",o:["Sugar in trace amounts","Transitory albuminuria","Nitrites","Increased pus cells"],a:0},
+{q:"Urinary changes in normal pregnancy EXCEPT:",o:["Increase RBF","Increase GFR","Increase kidney pelvis capacity","Increase protein in urine"],a:3},
+{q:"Condition common in 2nd trimester?",o:["Mastitis","Respiratory acidosis","Physiologic anemia","Physiologic edema"],a:2},
+{q:"Key mechanism newborns regulate temperature?",o:["Lower SA:mass ratio","Increase metabolic rate through thermogenesis","Decrease peripheral blood flow","Voluntary movement"],a:1},
+{q:"Shunt connecting pulmonary artery to aorta:",o:["Ductus venosus","Foramen ovale","Ductus arteriosus","Convection"],a:2},
+{q:"Heat loss from air currents over newborn:",o:["Evaporation","Conduction","Radiation","Convection"],a:3},
+{q:"Best prevents evaporative heat loss?",o:["Warm blankets","Near heater","Immediate drying after birth","Skin-to-skin"],a:2},
+{q:"Bathed & not dried quickly — heat loss mechanism?",o:["Radiation","Conduction","Evaporation","Conversion"],a:2},
+{q:"Pre-warmed blanket reduces which heat loss?",o:["Conduction","Convection","Evaporation","Radiation"],a:0},
+{q:"Minimize radiation heat loss?",o:["Drying quickly","Incubator","Keep away from cold walls/windows","Wet towels"],a:2},
+{q:"Consequence of extreme heat exposure in pregnancy?",o:["Strengthened immune system","Preterm birth","Decreased complications","Enhanced fetal development"],a:1},
+{q:"Reduce risks from extreme heat exposure?",o:["Stay hydrated & avoid prolonged heat","More direct sunlight","Avoid fluids in hot weather","Intense outdoor activity"],a:0},
+{q:"Indirect impact of climate change on pregnant women?",o:["Vector-borne diseases","Disruption of agriculture → food insecurity & malnutrition","Air pollution respiratory problems","Heat-related illnesses"],a:1}
+],
+finals_2022_t2: [
+{q:"Indirect obstetric deaths result from:",o:["Before pregnancy not due to direct causes","During pregnancy not due to direct obstetric causes","During pregnancy due to direct causes","During pregnancy not due to indirect causes"],a:1},
+{q:"LOA diagnosis means:",o:["Flexion, breech, sacrum denominator","Semi-extension, brow, forehead","Complete extension, face, mentum","Flexion, vertex, occiput denominator"],a:3},
+{q:"Normal labor is spontaneous expulsion of:",o:["Mature viable fetus","Fetus presenting by vertex","Fetus without episiotomy","A and B are true"],a:3},
+{q:"Anteverted uterus:",o:["Fundus tilted forward, angle ~90° between vagina & cervix","Slightly bends forward","Fundus tilted backward","Bending backward"],a:0},
+{q:"Obstetric conjugate:",o:["10.5cm from sacral promontory to superior margin of symphysis pubis","11cm from sacral promontory to superior margin","12.5cm to inferior margin","12.5cm from SI joint"],a:0},
+{q:"Prenatal visits week 36-40 scheduled:",o:["Monthly","Weekly","Every 2 weeks","As needed"],a:1},
+{q:"Multigravida is:",o:["In labor with first child","Pregnant first time","In labor with second or subsequent","Who has been pregnant several times"],a:3},
+{q:"Shortness of breath in late 3rd trimester explained as:",o:["Normal — fetus using more oxygen","Fundus high pushing diaphragm upwards","Allergic reaction","Complication of pregnancy"],a:1},
+{q:"Iron absorption increased by:",o:["Vitamin C","Calcium products","Fresh fruits","None"],a:0},
+{q:"LMP 23/03/2018 — EDD?",o:["30/12/2020","24/12/2020","01/01/2020","91/12/3806"],a:0},
+{q:"Danger signs EXCEPT:",o:["Persistent abdominal pain","Severe & persistent vomiting","Sudden gush of fluid","Severe constipation"],a:3},
+{q:"Uterus reaches umbilical level at:",o:["12 weeks","18 weeks","24 weeks","30 weeks"],a:2},
+{q:"Purplish discoloration of vaginal mucosa known as:",o:["Hegar's sign","Chadwick's sign","Goodell's sign","McDonald's sign"],a:1},
+{q:"Test for ballottement:",o:["Auscultate FHR","Palpate abdomen for movement","Assess cervix thinning","Gentle upward tap on cervix"],a:3},
+{q:"Positive sign of pregnancy?",o:["Fetal movement felt by mother","Enlargement of uterus","Positive pregnancy test","Positive ultrasound"],a:3},
+{q:"Hormone for positive pregnancy test:",o:["Estrogen","Progesterone","Human Chorionic Gonadotropin","FSH"],a:2},
+{q:"Structures forming placenta:",o:["Chorionic frondosum & decidua basalis","Amnion & chorion leave","Embryo & decidua capsularis","Decidua vera & chorion frondosum"],a:0},
+{q:"Common condition in 2nd trimester:",o:["Mastitis","Physiologic anemia","Respiratory acidosis","Physiologic edema"],a:1},
+{q:"Lowered Hb in normal pregnancy mainly due to:",o:["Low iron stores","Increased plasma volume","Blood lost to placenta","Decreased reticulocytosis"],a:1},
+{q:"Ovulation occurs when:",o:["Oxytocin too high","Blood level of LH is too high","Endometrial wall sloughed off","Progesterone level high"],a:1},
+{q:"Maternal causes of abortion:",o:["CL fails to produce enough estrogen","CL fails to produce enough progesterone to maintain decidua basalis or increase HCG","CL fails to produce enough progesterone to maintain decidua basalis or HCG","CL fails to produce enough estrogen to increase HCG"],a:2},
+{q:"First line management of inevitable abortion:",o:["Syntocinon 20 units IV","Woman should be admitted to hospital","Start IV infusion","Examine expelled products"],a:1},
+{q:"Hydatidiform mole is abnormal proliferation of:",o:["Desidua basalis","Chorionic leave","Chorionic villi","Desidua capsularis"],a:2},
+{q:"Post-op management after cesarean (1 hr):",o:["Monitor I&O every 4 hrs","Monitor vital signs & fundal status every 4-8 hrs for 24hrs","Give pain relief","Fluids & soft diet after 6hrs"],a:1},
+{q:"Episiotomy definition:",o:["Cut made to widen birth canal","Medication for pain","Cut to make baby smaller","Injection to numb perineum"],a:0}
+],
+
+// ===== فاينل 2021 ترم ثاني - جاهز لإضافة الأسئلة =====
+finals_2021_t2: [
+{q:"Signs of Mag. Toxicity which are:",o:["Loss of patellar reflex (knee-jerk reflex)","Respiratory rate less than 14/min","Urine output < 30 ml/hr","All the above"],a:3},
+{q:"Which of the following answers best describes the stage of pregnancy in which maternal and fetal blood are exchanged?",o:["Conception","9 weeks' gestation, when the fetal heart is well developed","32-34 weeks gestation","Maternal and fetal blood are never exchanged"],a:3},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Oxytocin is too high","Blood level of LH is too high","Progesterone level is high","Endometrial wall is sloughed off"],a:1},
+{q:"Which of the following statements is correct about the zona pellucida:",o:["Surrounds the oocyte in the ovary","Protects oocyte in the uterine tube","Is important for fertilization","All of the above"],a:3},
+{q:"The most correct sequence of early development following fertilization is:",o:["Zygote, morula, blastocyst","Oocyte, zygote, morula, blastocyst","Zygote, conceptus, blastocyst","Polar bodies, zygote, conceptus, blastocyst"],a:0},
+{q:"During which cycle day of a typical 28 day menstrual cycle does the follicular phase occur?",o:["Cycle days 7-14","Cycle days 14-28","Cycle days 1-6","Cycle days 1-13"],a:3},
+{q:"If the uterus is boggy during the 4th stage of labor the nurse must:",o:["Check the consistency of the fundus again after 30-min. interval","Massage the fundus firmly until it become firm","Grasp the fundus between palms & fingers and pinch it forceful","Turn the patient on her abdomen to compress her fundus against the mattress"],a:1},
+{q:"Which type of lochia should the nurse expect to find in a client 10 days PP?",o:["Foul-smelling","Lochia serosa","Lochia alba","Lochia rubra"],a:2},
+{q:"Which of the following circumstances is most likely to cause uterine atony and lead to PP hemorrhage?",o:["Hypertension","Cervical and vaginal tears","Urine retention","Endometritis"],a:2},
+{q:"Which of the following behaviors characterizes the PP mother in the taking in phase?",o:["Passive and dependant","Striving for independence and autonomy","Curious and interested in care of the baby","Exhibiting maximum readiness for new learning"],a:0},
+{q:"Content of blood vessels in umbilical cord:",o:["Two arteries and one vein","One artery and one vein","Two veins and one artery","Two veins only"],a:0},
+{q:"Heba has been experiencing regular, coordinated contractions with cervical dilatation moving from 4 cm to 6 cm in the last half hour, and her membranes are still intact; Heba is in which stage of labor?",o:["Latent phase of the first stage of labor","Active phase of the first stage of labor","The third stage of labor","The second stage of labor"],a:1},
+{q:"The criteria for severe pre-eclampsia include all the following, EXCEPT:",o:["Diastolic blood pressure of 110 mmHg or more","Proteinuria more than 5g/24 hours","Decreased hematocrit","Oliguria"],a:2},
+{q:"The contraction in active phase of labour became stronger, longer and comes:",o:["Every 3-5 minutes","Every 5-10 minutes","Every 10-15 minutes","Every 20-25 minutes"],a:0},
+{q:"Bispinous diameter 10.5 cm. Between ischial spines. If less than ...... there is 50% chance of surgical intervention during labour.",o:["9.5cm","10.5cm","11.5cm","12.5 cm"],a:0},
+{q:"Effacement means:",o:["Shortening of cervical canal","Thinning of cervical canal","Lengthening of cervical canal","All of the above is not true"],a:0},
+{q:"Decrement means:",o:["Letting up the contraction","The peak of the contraction","Building up the contraction","Static contraction"],a:0},
+{q:"Expulsion of placenta takes place by:",o:["Contraction","Contraction then by bearing down efforts","By retraction","By bearing down efforts"],a:1},
+{q:"The corpus luteum secretes which of the following hormones?",o:["Progesterone and Estrogen","FSH and LH","Progesterone and LH","FSH and Estrogen"],a:0},
+{q:"A multipara is a woman:",o:["In labor with or having born her first child","Pregnant for the first time","In labor with or having born her second or subsequent child","Who has been pregnant several times"],a:3},
+{q:"Which type of lochia should the nurse expect to find in a client 2 days PP?",o:["Foul-smelling","Lochia serosa","Lochia alba","Lochia rubra"],a:3},
+{q:"While teaching a preconception class, the nurse includes which of the following recommendations to decrease the risk of congenital anomalies as neural tube defects?",o:["500 mg vitamin C every day","400 mcg folic acid every day","600 mg vitamin A every day","1500 mg calcium every day"],a:1},
+{q:"In the later part of the 3rd trimester, the mother may experience shortness of breath. This complaint maybe explained as:",o:["A normal occurrence in pregnancy because the fetus is using more oxygen","The fundus of the uterus is high pushing the diaphragm upwards","The woman is having allergic reaction to the pregnancy and its hormones","The woman may be experiencing complication of pregnancy"],a:1},
+{q:"A postpartum nurse is taking the vital signs of a woman who delivered a healthy newborn infant 4 hours ago. The nurse notes that the mother's temperature is 38 C°. Which of the following actions would be most appropriate?",o:["Give medication","Notify the physician","Document the findings","Increase hydration by encouraging oral fluids"],a:3},
+{q:"The objectives of antenatal care include which of the following:",o:["Ensure that the pregnant woman and her fetus are in good health","Prepare the woman for labor, lactation and care of her infant","Early detection and treatment of any complication for the mother or the fetus","All of the above"],a:3},
+{q:"As the graafian follicle matures, a massive amount of estrogen is released which causes a luteinizing hormone surge. Approximately, what cycle day does the LH surge occur?",o:["Cycle day 5-8","Cycle day 1-6","Cycle day 11-13","Cycle day 14-28"],a:2},
+{q:"Which of the following statements regarding oxygen carriage by fetal blood is correct?",o:["Blood returning to the fetus via the umbilical vein is fully saturated with oxygen","Fetal haemoglobin has a higher affinity for oxygen than adult haemoglobin","Fetal blood has a lower haemoglobin content than adult blood","Blood perfusing the brain of a fetus has the same PaO2 as that of blood in descending aorta"],a:1},
+{q:"Increment of contraction means:",o:["Letting up the contraction","The peak of the contraction","Building up the contraction","Static contraction"],a:2},
+{q:"Effacement and dilatation of cervix means:",o:["Shortening of cervical canal","Dilatation of external os","Lengthening of cervical canal","First and second are true"],a:3},
+{q:"Which of the following statements regarding respiration in the fetus and newborn is correct?",o:["The peripheral chemoreceptors are active in the fetus","All of the output of the right ventricle passes through the lungs in the newborn","The first breath is achieved by large changes in the intrathoracic pressure","Lack of surfactant in the neonate has little effect on respiration"],a:2},
+{q:"Which of the following is the most serious adverse effect associated with oxytocin administration during labor?",o:["Tetanic contractions","Elevated blood pressure","Early decelerations of FHR","Water intoxication"],a:0},
+{q:"A client arrives at a birthing center in active labor. Her membranes are still intact, and the nurse-midwife prepares to perform an amniotomy. A nurse who is assisting the nurse-midwife explains to the client that after this procedure, she will most likely have:",o:["Less pressure on her cervix","Increased efficiency of contractions","Decreased number of contractions","The need for increased maternal blood pressure monitoring"],a:1},
+{q:"Any pregnancy regardless of duration including the present pregnancy:",o:["Antenatal","Primigravida","Gravida","Para"],a:2},
+{q:"The process in which the uterus returns to nearly to pre pregnant size & condition is called:",o:["Diaphoresis","Involution","Sub-involution","Autolysis"],a:1},
+{q:"Immediately after delivery, the location of uterus is normally at:",o:["Midline and halfway between the symphysis pubis and the umbilicus","The level of the umbilicus","Below umbilicus by 1 fingerbreadth","Under umbilicus by one finger"],a:1},
+{q:"A primi gravida delivered her baby from one hour ago, and transferred to the post-partum ward, when the nurse assesses her lochia, she found:",o:["Pinkish yellow discharge","Dark red discharge","Creamy or white colored discharge","Bluish discharge"],a:1},
+{q:"Lochia serosa is:",o:["Creamy or white colored discharge containing leucocytes and mucus","Pinkish yellow discharge containing less blood and more serum","Red in color due to the presence of a fair amount of blood","Brown in color and containing more blood clots"],a:1},
+{q:"Danger signs during post-partum period for the mother:",o:["Excessive bleeding","Foul smelling vaginal discharge","Fever with or without chills","All of the above"],a:3},
+{q:"Fertility in women is impaired by:",o:["Hernia","High blood pressure","Obesity","Gallstones"],a:2},
+{q:"A nurse is preparing to assess the uterine fundus of a client in the immediate postpartum period. When the nurse locates the fundus, she notes that the uterus feels soft and boggy. Which of the following nursing interventions would be most appropriate initially?",o:["Massage the fundus until it is firm","Elevate the mothers legs","Push on the uterus to assist in expressing clots","Encourage the mother to void"],a:0},
+{q:"Fatma has been experiencing regular, coordinated contractions with cervical dilatation moving from 4 cm to 6 cm in the last half hour and her membranes are still intact. Fatma in which of the following stages of labor?",o:["Latent phase of second stage of labor","Active phase of first stage of labor","Placental stage of third stage of labor","Pre delivery stage or pre labor stage of labor"],a:1},
+{q:"Criteria of normal labor include the following except:",o:["Single or twins","Vertex presentation","Viable fetus","Through birth canal"],a:0},
+{q:"One of the following is not an internal structure of the female reproductive organs:",o:["Fallopian tubes","Ovaries","Pelvis","Vagina"],a:2},
+{q:"Which male hormone is responsible for maintaining spermatogenesis, increasing sperm production, and producing seminal fluid?",o:["Human chorionic gonadotropin (HCG)","Insulin","Semen","Testosterone"],a:3},
+{q:"Which of the following are sure signs of labor?",o:["Contractions that regular & increase in frequency and duration","Bloody show","Cervical dilation & effacement","All of the above"],a:3},
+{q:"Several factors affect labor, which of the following factors refers to the passage way?",o:["Size of the fetal head and its ability to mold to the maternal pelvis","The presentation of the fetus in relation to maternal pelvis","The structure of the maternal pelvis","The fetal attitude"],a:2},
+{q:"Ms. A tells you that her breasts feel warm and tender. As this is the third day Postpartum, it would be best to tell her:",o:["This primary engorgement, which is a normal finding","Her infant must be draining too much milk at feedings","This suggests that a breast infection (mastitis) is developing","She needs to drink more fluid to reduce inflammation"],a:0},
+{q:"After ovulation has occurred, the ovum is believed to remain viable for:",o:["6-12 hours","24-36 hours","48-72 hours","90-100 hours"],a:0},
+{q:"Risk factors for placenta previa:",o:["Maternal age ≥ 40, multipara, Smoking","Previous Cesarean section, Previous abortion","Congenital anomalies, Pregnancy-induced hypertension","All of them"],a:3},
+{q:"The following are complications of placenta praevia except:",o:["Antepartum hemorrhage or Postpartum hemorrhage","Malpresentation, Abnormal placentation","Premature delivery","Placenta covers internal os partially"],a:3},
+{q:"The following are characteristics of abruptio placenta except:",o:["It's a premature separation of a normally situated placenta after the 28th week of pregnancy","It's characterised by, severe abdominal pain, dark red vaginal bleeding","It's due to folate deficiency and may be vitamin C, K, or E deficiency","It's due to trauma Sudden drop of intrauterine pressure as rupture of membranes"],a:2},
+{q:"Major factors interact during normal childbirth, they are:",o:["Passage, power, presentation and placenta","Power, passage, passenger, prejodus and psychological","Pelvis, skull, contraction and fetal position","Power, passenger and placenta"],a:1},
+{q:"The lie of the fetus is the relationship of:",o:["The denominator part to the mother's pelvis","The attitude of the fetus to the uterus","The long axis of the fetus to the long axis of the uterus","Fetal parts to each others"],a:2},
+{q:"What is the primary nursing action when umbilical cord is prolapsed?",o:["Place the client on bed rest and begin monitoring maternal VS & FHR","Place the client on bed rest and elevate the maternal hips on a pillow","Notify the physician & prepare the client for surgery & monitor FHR","Place the client on bed rest & apply sterile warm dressing to the exposed cord"],a:2},
+{q:"When uterine rupture occurs, which would be the priority goal of planning & implementing nursing care?",o:["Take immediate steps to prevent or limit hypovolemic shock","Take immediate steps to prevent or limit hypervolemic shock","Place a client on bed rest, monitor maternal VS & FHR","Place a client on bed rest, start IV, monitor maternal VS & FHR"],a:3},
+{q:"A breastfeeding client informs that nurse that she is unable to maintain her milk supply, what instructions should the nurse give to the client to improve milk supply?",o:["Apply ice to the breasts","Take cold bath","Perform kegel exercise","Empty the breast frequently"],a:3},
+{q:"In taking in phase of maternal role described by Rubin, the nurse would expect the woman behavior to be characterized as which of the following:",o:["Adjusting to her new relationships","Gaining self confidence","Resuming control over her life","Being passive & dependent"],a:3},
+{q:"A nurse is assessing a client with postpartum hemorrhage; the client is presently on IV oxytocin. All the following interventions should the nurse perform to evaluate the efficacy of treatment except:",o:["Monitor the client vital signs","Assess the clients uterine tone","Get a pad count","Assess the client's skin turgor"],a:3},
+{q:"Which of the following is a sign of imminent delivery?",o:["Lightening","Bloody show","Rupture of membranes","All of the above"],a:3}
+],
+
+// ===== ميدترمات =====
+midterm_2026_t1_g1: [
+{q:"The term antenatal care refers to:",o:["Care after childbirth","Emergency obstetric care","Planned examination and observation from conception till birth","Postpartum counseling"],a:2},
+{q:"The main goal of antenatal care is to:",o:["Prevent pregnancy","Train nurses","Promote, protect, and maintain the health of the mother","Increase hospital admissions"],a:2},
+{q:"Risks in pregnancy can be reduced through:",o:["Hospital medication","Effective, accessible, and acceptable maternity care","Promote awareness of anxiety","Exercise alone"],a:1},
+{q:"One of the objectives of antenatal care is:",o:["To increase maternal anxiety","Isolation","To delay hospital visits","To detect high-risk cases early"],a:3},
+{q:"A major factor affecting a mother's use of antenatal care services is:",o:["Religion","Socioeconomic status","To promote violation of pregnant women","Increase the number of birth"],a:1},
+{q:"Antenatal visits are scheduled every two weeks during:",o:["First trimester","7th and 8th month","1st and 2nd month","9th month"],a:1},
+{q:"Which of the following is NOT a component of antenatal care?",o:["History taking","Physical examination","Laboratory investigations","Postnatal isolation"],a:3},
+{q:"History taking in antenatal care includes:",o:["Only obstetrical history","Personal, family, medical, menstrual, and obstetrical history","Blood pressure checks only","Diet plan only"],a:1},
+{q:"Family history is important to identify:",o:["Allergies","Hereditary disorders","Sleep pattern","Type of delivery"],a:1},
+{q:"Menstrual history helps determine:",o:["Estimated date of delivery","Baby's weight","Sleep pattern","Feeding habits"],a:0},
+{q:"Which of the following is part of the bony pelvis?",o:["Sacrum","Clitoris","Ovary","Vagina"],a:0},
+{q:"The pelvis functions to:",o:["Support the trunk","Protect pelvic organs","Provide attachment for muscles","All of the above"],a:3},
+{q:"The true pelvis is located:",o:["Above the pelvic brim","Below the pelvic brim","At the level of the umbilicus","In the abdomen"],a:1},
+{q:"Which structure forms the posterior wall of the pelvis?",o:["Pubic bone","Sacrum","Ischium","Coccyx"],a:1},
+{q:"The female pelvis compared to the male pelvis is:",o:["Narrower","Deeper","Broader and shallower","Heavier"],a:2},
+{q:"A nurse is assisting in performing an assessment on a client who suspects that she is pregnant. Which of the following is a probable sign of pregnancy?",o:["Nausea and vomiting","Fetal heart rate detected by nonelectric device","Chadwick's sign","Outline of the fetus via radiography or ultrasound"],a:2},
+{q:"What event occurring in the second trimester helps the expectant mother to accept the pregnancy?",o:["Lightening","Ballottement","Pseudocyesis","Quickening"],a:3},
+{q:"Which of the following finding in a woman would be consistent with a pregnancy of two months?",o:["Weight gain of 6-10 lbs. and presence of uterine gravidarum","Fullness of the breast and urinary frequency","Braxton Hicks contractions and quickening","Increased respiratory rate and ballottement"],a:1},
+{q:"During auscultation of maternal abdomen, the nurse heard a soft blowing sound that corresponds to the maternal pulse. This sound is called:",o:["Fetal souffle","Uterine souffle","Fetal heart rate","Funic souffle"],a:1},
+{q:"Which of the following is a positive sign of pregnancy?",o:["Fetal movement felt by mother","Enlargement of the uterus","Positive pregnancy test","Positive ultrasound"],a:3},
+{q:"The nurse recognizes that an expected change in the hematologic system that occurs during the 2nd trimester of pregnancy is:",o:["A decrease in WBC's","In increase in hematocrit","An increase in blood volume","A decrease in sedimentation rate"],a:2},
+{q:"Which of the following conditions is common in pregnant women in the 2nd trimester of pregnancy?",o:["Mastitis","Respiratory acidosis","Physiologic anemia","Physiologic edema"],a:2},
+{q:"In normal physiological changes in pregnancy, all of the following are increased EXCEPT:",o:["Glomerular filtration rate","Stroke volume","Peripheral resistance","White blood cells"],a:2},
+{q:"Which of the following findings in the urinary system is considered physiological finding during pregnancy?",o:["Sugar in the urine in trace amounts","Transitory albuminuria","Nitrites in the urine","Increase pus cells in urine"],a:0},
+{q:"During pregnancy, the uterine smooth muscle is quiescent. As a result, forceful uterine contractions do not occur until the ninth month of pregnancy. What explains the quiescence of uterine smooth muscle during gestation?",o:["Oxytocin inhibits contraction of uterine smooth muscle","Low levels of blood flow to uterine smooth muscle","Prostaglandins inhibit contraction of uterine smooth muscle","High levels of progesterone suppress uterine contraction"],a:3},
+{q:"The following are physiological changes of pregnancy in skin EXCEPT:",o:["Chloasma","Macule-papular rash","Linea Nigra","Stretch Marks"],a:1},
+{q:"Changes in the urinary tract system in pregnancy include:",o:["Increase the glomerular filtration rate (GFR)","Decrease in renal plasma flow (RPF)","Marked increase in both GFR & RPF when the patient is supine","Increase in BUN & creatinine"],a:0},
+{q:"A pregnant woman at 32 weeks' gestation complains of feeling dizzy and lightheaded while her fundal height is being measured. Her skin is pale and moist. The nurse's initial response would be to:",o:["Assess the woman's blood pressure and pulse","Have the woman breathe into a paper bag","Raise the woman's legs","Turn the woman on her left side"],a:3},
+{q:"Lowered haemoglobin during normal pregnancy is a physiological finding. It is mainly due to:",o:["Low iron stores in all women","Blood lost to the placenta","Increased plasma volume","Decreased reticulocytosis"],a:2},
+{q:"The nurse is aware that an adaptation of pregnancy is an increased blood supply to the pelvic region that results in a purplish discoloration of the vaginal mucosa, which is known as:",o:["Hegar's sign","Chadwick's sign","Goodell's sign","Mc Donald's sign"],a:1}
+],
+midterm_2026_t1_g2: [
+{q:"Gravida refers to:",o:["Number of live births","Number of pregnancies","Number of abortions","Number of living children"],a:1},
+{q:"The approximate weight gain during pregnancy is:",o:["2 kg","5 kg","12 kg","20 kg"],a:2},
+{q:"Obesity during pregnancy increases the risk of:",o:["Hypoglycemia","Gestational diabetes","Anemia","Dehydration"],a:1},
+{q:"The mother should feel at least ___ fetal movements in 12 hours:",o:["2","5","10","20"],a:2},
+{q:"Antenatal visits are scheduled every week during:",o:["First trimester","7th and 8th month","1st and 2nd month","9th month"],a:3},
+{q:"Which of the following is a danger sign in pregnancy?",o:["Mild ankle swelling","Persistent vomiting","Good fetal movement","Normal weight gain"],a:1},
+{q:"Pregnant women should avoid:",o:["Fiber-rich food","Excess salt and strong tea","Fruits","Vegetables"],a:1},
+{q:"The best sleeping position for pregnant women is:",o:["Supine","Left lateral","Prone","Sitting"],a:1},
+{q:"Exercises after the first trimester should avoid:",o:["Standing","Supine position","Sitting","Side-lying position"],a:1},
+{q:"One contraindication for exercise during pregnancy is:",o:["Normal BP","Vaginal bleeding","Regular menses","Good nutrition"],a:1},
+{q:"Which of the following is part of the bony pelvis?",o:["Sacrum","Clitoris","Ovary","Vagina"],a:0},
+{q:"The pelvis functions to:",o:["Support the trunk","Protect pelvic organs","Provide attachment for muscles","All of the above"],a:3},
+{q:"The true pelvis is located:",o:["Above the pelvic brim","Below the pelvic brim","At the level of the umbilicus","In the abdomen"],a:1},
+{q:"Which structure forms the posterior wall of the pelvis?",o:["Pubic bone","Sacrum","Ischium","Coccyx"],a:1},
+{q:"The female pelvis compared to the male pelvis is:",o:["Narrower","Deeper","Broader and shallower","Heavier"],a:2},
+{q:"During pregnancy the resting pulse is:",o:["Decreased by 30 beats/min","Decreased by 10–15 beats/min","Increased by 10–15 beats/min","Increased by 30 beats/min"],a:2},
+{q:"The increased blood volume during normal pregnancy is made up of:",o:["Plasma only","More plasma than erythrocytes","More erythrocytes than plasma","Erythrocytes only"],a:1},
+{q:"What event occurring in the second trimester helps the expectant mother to accept the pregnancy?",o:["Lightening","Ballottement","Pseudocyesis","Quickening"],a:3},
+{q:"During auscultating maternal abdomen, the nurse heard a soft blowing sound that corresponds to the maternal pulse. This sound is called:",o:["Fetal souffle","Uterine souffle","Fetal heart rate","Funic souffle"],a:1},
+{q:"The hormone responsible for a positive pregnancy test is:",o:["Estrogen","Progesterone","HCG","FSH"],a:2},
+{q:"The nurse recognizes that an expected change in the hematologic system that occurs during the 2nd trimester of pregnancy is:",o:["A decrease in WBCs","An increase in hematocrit","An increase in blood volume","A decrease in sedimentation rate"],a:2},
+{q:"Which of the following conditions is common in pregnant women in the 2nd trimester of pregnancy?",o:["Mastitis","Physiologic anemia","Respiratory acidosis","Physiologic edema"],a:1},
+{q:"In normal physiological changes in pregnancy, all of the following are increased EXCEPT:",o:["Glomerular filtration rate","Stroke volume","Peripheral resistance","White blood cells"],a:2},
+{q:"Changes in the urinary system that might occur during pregnancy are:",o:["Sugar in the urine","Transitory albuminuria","Nitrites in the urine","a and b"],a:3},
+{q:"All of the following changes occur in urinary system during normal pregnancy EXCEPT:",o:["Increase renal blood flow","Increase glomerular filtration rate","Increase capacity of kidney pelvis","Increase protein in urine"],a:3},
+{q:"The following are physiological changes of pregnancy in skin EXCEPT:",o:["Chloasma","Maculo-papular rash","Linea Nigra","Stretch Marks"],a:1},
+{q:"After the first four months of pregnancy, the chief source of estrogen and progesterone is the:",o:["Placenta","Adrenal cortex","Corpus luteum","Anterior hypophysis"],a:0},
+{q:"The nurse is aware that an adaptation to pregnancy is including increased blood supply to the pelvic region that results in a purplish discoloration of the vaginal mucosa, which is known as:",o:["Ladin's sign","Hegar's sign","Goodell's sign","Chadwick's sign"],a:3},
+{q:"Lowered hemoglobin during normal pregnancy is a physiological finding. It is related to:",o:["Low iron stores in all women","Blood lost to the placenta","Increased plasma volume","Decreased reticulocytosis"],a:2},
+{q:"What hormone is responsible for the decrease in systemic vascular resistance during pregnancy?",o:["Progesterone","Estrogen","Vasopressin","HCG"],a:0}
+],
+midterm_2026_t2: [
+{q:"Which of the following is a common respiratory change in pregnancy?",o:["Lung collapse","Decreased respiratory rate","Decreased oxygen consumption","Increased tidal volume"],a:3},
+{q:"Which of the following is a positive sign of pregnancy?",o:["Breast changes","Nausea and vomiting","Amenorrhea","Fetal heart sounds"],a:3},
+{q:"The true pelvis is located:",o:["Below the pelvic brim","Above the pelvic brim","In the abdomen","At the level of the umbilicus"],a:0},
+{q:"Which structure forms the posterior wall of the pelvis?",o:["Pubic bone","Ischium","Sacrum","Ilium"],a:2},
+{q:"Absorption of iron is improved by:",o:["Vitamin d","Vitamin c","Calcium products","Fresh fruits"],a:1},
+{q:"The most reliable method for early pregnancy diagnosis is:",o:["Ultrasound","Urine pregnancy test","Abdominal palpation","Breast examination"],a:0},
+{q:"Which of the following is part of the bony pelvis?",o:["Vagina","Clitoris","Sacrum","Ovary"],a:2},
+{q:"Chadwick's sign refers to:",o:["Bluish discoloration of vagina","Breast tenderness","Uterine enlargement","Softening of cervix"],a:0},
+{q:"The nurse teaches a pregnant woman to avoid lying on her back. The nurse has based this statement on the fact that:",o:["Cause increased placental perfusion","Interfere with free movement of the coccyx","Unduly prolong labor","Lead to transient episodes of hypotension"],a:3},
+{q:"During pregnancy, cardiac output:",o:["Increases","Decreases","Stops temporarily","Remains the same"],a:0},
+{q:"During pregnancy, glomerular filtration rate:",o:["Stops","Increases","Decreases","Remains constant"],a:1},
+{q:"Which hormone is mainly responsible for maintaining pregnancy?",o:["Progesterone","Prolactin","Estrogen","Oxytocin"],a:0},
+{q:"A pregnant woman dies in a car accident. This is considered:",o:["Coincidental/accidental death","Indirect obstetric death","Direct obstetric death","Late maternal death"],a:0},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Oxytocin is too high","Progesterone level is high","Blood level of LH is too high","Endometrial wall is sloughed off"],a:2},
+{q:"Danger signs of pregnancy are the following EXCEPT:",o:["Sever & persistent vomiting","Persistent abdominal pain","Sudden gush of fluid from vagina","Constipation"],a:3},
+{q:"Does the proliferative phase occur? During which cycle day of a typical 28-day menstrual cycle:",o:["Cycle day 14-28","Cycle day 1-6","Cycle day 1-14","Cycle day 7-14"],a:3},
+{q:"Goodell's sign indicates:",o:["Softening of the cervix","Cervical dilation","Softening of uterus","Uterine contraction"],a:0},
+{q:"Menstrual Period (LMP) was on 20/03/2026, what would her Estimated Date of Delivery (EDD) be?",o:["20/1/2026","1/12/2026","29/12/2026","27/12/2026"],a:2},
+{q:"During a prenatal visit at 38 weeks, a nurse assesses the fetal heart rate. The nurse determines that the fetal heart rate is normal if which of the following is noted?",o:["150 BPM","100 BPM","80 BPM","180 BPM"],a:0},
+{q:"A woman dies during pregnancy or within 42 days after the end of pregnancy. This is defined as:",o:["Perinatal mortality","Maternal mortality","Neonatal mortality","Infant mortality"],a:1},
+{q:"The female pelvis compared to the male pelvis is:",o:["Narrower","Heavier","Broader and shallower","Deeper"],a:2},
+{q:"The pelvis functions are:",o:["Protect pelvic organs","Support the trunk","Provide attachment for muscles","All answers are true"],a:3},
+{q:"The cell whose function is to produce food for the embryo is:",o:["Amnion","Morula","Blastocyst","Trophoblast"],a:3},
+{q:"If fertilization occurs the corpus luteum will act as a temporary endocrine structure to release hormones. It will do this until the placenta is fully developed to take over with hormone secretion and this occurs at approximately?",o:["20 weeks gestation","10 weeks gestation","2 weeks gestation","4 weeks gestation"],a:1},
+{q:"A nursing instructor is conducting lecture and is reviewing the functions of the female reproductive system. She asks Ahmed to describe the follicle-stimulating hormone and the luteinizing hormone. Ahmed accurately responds by stating that:",o:["FSH and LH stimulate the formation of breast milk","FSH and LH are secreted by the adrenal glands","FSH and LH are released from the anterior pituitary gland","FSH and LH are secreted by the corpus luteum of the ovary"],a:2},
+{q:"Maternal mortality ratio is calculated per:",o:["1,000 live births","10,000 live births","1,000 women","100,000 live births"],a:3},
+{q:"Goodell's sign indicates:",o:["Softening of uterus","Uterine contraction","Cervical dilation","Softening of the cervix"],a:3},
+{q:"The pregnant uterus reaches the umbilical level at:",o:["24 weeks","12 weeks","30 weeks","18 weeks"],a:0},
+{q:"The chief function of progesterone is the:",o:["Development of the female reproductive system","Preparation of the uterus to receive a fertilized egg","Establishment of secondary male sex characteristics","Stimulation of the follicles for ovulation to occur"],a:1},
+{q:"The most common gastrointestinal symptom in early pregnancy is:",o:["Nausea and vomiting","Constipation","Heartburn","Diarrhea"],a:0},
+{q:"A multigravida is a woman:",o:["Pregnant for the first time","In labor with or having born her first child","Who has been pregnant several times","Subsequent child"],a:2},
+{q:"During which stage of the menstrual cycle does the endometrium layer thicken?",o:["Secretory phase","Proliferative Phase","Luteal Phase","Ovulation Phase"],a:0},
+{q:"A client reports that her only discomfort is nausea in the morning. Which of the following would be an INAPPROPRIATE instruction by the nurse?",o:["Increase fatty diet","Eating a few crackers will often decrease nausea","Avoid liquid in the early morning","Eating six smaller meals rather than three large meals will often decrease nausea"],a:0},
+{q:"Which of the following is a presumptive sign of pregnancy?",o:["Ultrasound visualization of fetus","Positive hCG test","Fetal heart sounds","Quickening"],a:3},
+{q:"Implantation of the fertilized human ovum occurs at the approximately what time after fertilization?",o:["Five days","One day","Seven days","Three days"],a:2},
+{q:"The union of which of the following structures is responsible for the formation of the placenta?",o:["Chorionic frondosum & deciduas basalis","Deciduas vera & chorion frodosum","Embryo & decidua capsularis","Amnion & chorion leave"],a:0},
+{q:"Which of the following the Objectives of Antenatal Care?",o:["To prepare the woman for labor, lactation and care of her infant","All of the above","To ensure that the pregnant woman and her fetus are in the health","To early detection and treat any complication for mother or the fetus"],a:1},
+{q:"A nursing instructor is conducting lecture and is reviewing the functions of the female stimulating hormone and the luteinizing hormone. Ahme accurately responds by:",o:["FSH and LH stimulate the formation of breast milk","FSH and LH are secreted by the adrenal glands","FSH and LH are released from the anterior pituitary gland","FSH and LH are secreted by the corpus luteum of the ovary"],a:2},
+{q:"Absorption of iron is inhibited by:",o:["Fresh fruits","Vitamin c","folic acid","Calcium products"],a:3},
+{q:"A woman dies from postpartum hemorrhage. This death is classified as for Review:",o:["Coincidental death","Late maternal death","Indirect obstetric death","Direct obstetric death"],a:3}
+],
+midterm_2025_t2: [
+{q:"A client reports that her only discomfort is nausea in the morning. Which of the following would be an INAPPROPRIATE instruction by the nurse?",o:["Eating a few crackers will often decrease nausea","Avoid liquid in the early morning","Eating six smaller meals rather than three large meals will often decrease nausea","Increase fatty diet"],a:3},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Endometrial wall is sloughed off","Progesterone level is high","Oxytocin is too high","Blood level of LH is too high"],a:3},
+{q:"During a prenatal visit at 38 weeks, a nurse assesses the fetal heart rate. The nurse determines that the fetal heart rate is normal if which of the following is noted?",o:["180 BPM","150 BPM","100 BPM","80 BPM"],a:1},
+{q:"During pregnancy, the uterine smooth muscle is quiescent. As a result, forceful uterine contractions do not occur until the ninth month of pregnancy. What explains the quiescence of uterine smooth muscle during gestation?",o:["Low levels of blood flow to uterine smooth muscle","Oxytocin inhibits contraction of uterine smooth muscle","High levels of progesterone suppress contractile activity of uterine smooth muscle","Prostaglandins such as prostaglandin E2 inhibit contraction of uterine smooth muscle"],a:2},
+{q:"The functions of the ovaries are the following Except:",o:["Produce, mature, and discharge ova","Produce estrogen","Produce progesterone","Produce oxytocin"],a:3},
+{q:"The gynecoid pelvis has one from the following:",o:["Heart shaped brim","Long oval brim","Kidney shaped brim","Round brim"],a:3},
+{q:"A nursing instructor is conducting lecture and is reviewing the functions of the female reproductive system. She asks Ahmed to describe the follicle stimulating hormone and the luteinizing hormone. Ahmed accurately responds by stating that:",o:["FSH and LH are released from the anterior pituitary gland","FSH and LH are secreted by the corpus luteum of the ovary","FSH and LH are secreted by the adrenal glands","FSH and LH stimulate the formation of breast milk"],a:0},
+{q:"Which of the following is a potential consequence of drought caused by climate change?",o:["Increased availability of clean water","Reduced waterborne diseases","None of the above","Water scarcity and contamination"],a:3},
+{q:"The nurse teaches a pregnant woman to avoid lying on her back. The nurse has based this statement on the knowledge that the supine position can:",o:["Interfere with free movement of the coccyx","Cause increased placental perfusion","Unduly prolong labor","Lead to transient episodes of hypotension"],a:3},
+{q:"Which of the following are the normal symptoms of pregnancy in the first trimester?",o:["Nausea and vomiting","Fetal movement","Dyspnea","Palpation of fetal parts"],a:0},
+{q:"Which of the following circumstances is most likely to cause Post Partum hemorrhage?",o:["Uterine retention","Contracted uterus","Cervical stenosis","Breast feeding the infant"],a:0},
+{q:"The external female reproductive organs include that:",o:["The hymen, the vaginal opening, and the uterus","The vagina, the clitoris, and the mons pubis","The vaginal opening, the labia majora, and the clitoris","The hymen, the ovaries, and the clitoris"],a:2},
+{q:"The following are presumptive skin signs of pregnancy EXCEPT:",o:["Linea Nigra","Maculo-papular rash","Stretch Marks","Chloasma"],a:1},
+{q:"The nurse is assessing the lochia on a 1 day PP patient. The nurse notes that the lochia is red and has a malodorous smell. The nurse determines that this assessment finding is:",o:["Indicates the presence of infection","Indicates the need for increasing ambulation","Normal","Indicates the need for increasing oral fluids"],a:0},
+{q:"Prenatal visits during week 36-40 are routinely scheduled:",o:["Weekly","As needed","Monthly","Every 2 weeks"],a:0},
+{q:"Common causes of slow involution include all the following except:",o:["Complicated labor","Early ambulation","Distended bladder","Retained placental tissue"],a:1},
+{q:"A nurse is reviewing the record of a client who has just been told that a pregnancy test is positive. The physician has documented the presence of a Goodell's sign. The nurse determines this sign indicates:",o:["A soft blowing sound that corresponds to the maternal pulse","The presence of fetal movement","A softening of the cervix","The presence of hCG in the urine"],a:2},
+{q:"A client has received treatment for a warm, reddened, painful area in the breast as well as cracked and fissured nipples. The client expresses the desire to continue breast-feeding. All the following instructions should the nurse include to prevent a recurrence of this condition except:",o:["Wash the nipples with soap and water","Expose the nipples to air for part of each day","Release the baby's grasp on the nipple before removing the baby from the breast","Wash hands before handling the breast and breast-feeding"],a:2},
+{q:"Prolonged labour that lasts more than:",o:["10 hrs","14 hrs","12 hrs","24 hrs"],a:3},
+{q:"Lowered Hemoglobin during normal pregnancy is a physiological finding. It's mainly due to:",o:["Decreased reticulocytosis","Blood lost to the placenta","Increased plasma volume","Low iron stores in all women"],a:2},
+{q:"Breast lobes that contain the following:",o:["15 to 20 lobes","20-25 lobes","25-35 lobes","20-30 lobes"],a:0},
+{q:"In initial (Latent) Phase: Contractions comes every:",o:["5 to 7 minutes","5 to 8 minutes","10 to 15 minutes","5 to 9 minutes"],a:2},
+{q:"During which cycle day of a typical 28-day menstrual cycle does the proliferative phase occur?",o:["Cycle day 1-6","Cycle day 7-14","Cycle day 1-14","Cycle day 14-28"],a:1},
+{q:"Indirect obstetric deaths are those resulting from previous existing disease or disease that developed:",o:["During pregnancy and which was not due to indirect obstetric causes","During pregnancy and which was not due to direct obstetric causes","During pregnancy and which was due to direct obstetric causes","During pregnancy and which was not due to indirect obstetric causes"],a:1},
+{q:"If the uterus is boggy during the fourth stage of labor the nurse must:",o:["Turn the patient on her abdomen to compress her fundus against the mattress","Massage the fundus firmly with the open hand until it becomes firm","Check the consistency of the fundus again after 30 minutes interval","Grasp the fundus between palms & fingers and pinch it forcefully"],a:1},
+{q:"When assessing postpartum client after 1 hour from delivery, the nurse should be aware that which of the following is normal?",o:["The fundus should be soft and easily palpated","Lochia rubra usually appears after 7 days","The fundus should be in the midline and firm and at umbilical level","Lochia rubra contains large clot"],a:2},
+{q:"Platypelloid pelvis is:",o:["Oval shaped","Wedged and angular","Heart shaped","Kidney shaped"],a:3},
+{q:"During auscultating maternal abdomen, the nurse heard a soft blowing sound that corresponds to the maternal pulse. This sound is called:",o:["Fetal souffle","Funic souffle","Uterine souffle","Fetal heart rate"],a:2},
+{q:"How does climate change affect the food system?",o:["It threatens food quality and disrupts production","It has no impact on food availability","It improves food quality","It reduces food costs"],a:0},
+{q:"The hip bone consists of all the following except:",o:["Ilium","Coccyx","Pubis","Sacrum"],a:1},
+{q:"What is the major cause of the decrease in residual volume in a pregnant woman?",o:["Elevation of the diaphragm","Estrogen and progesterone hormonal interactions","Increase of the overall vital capacity","Increased respiratory rate"],a:0},
+{q:"The pregnant uterus reach the umbilical level at:",o:["24 weeks","30 weeks","18 weeks","12 weeks"],a:0},
+{q:"Regarding renal changes in pregnancy, all of the following are true EXCEPT:",o:["Glycosuria could be normal","Mild hydronephrosis is normal","Glomerular filtration rate is increased by 50%","Blood flow is increased by 10%"],a:3},
+{q:"Elements of maternal health services in antenatal care include all the following except:",o:["Assessment history taking, physical examination","Health promotion: Advice on nutrition & health care","Prevention Early detection and management","Health promotion for the newborn and mother"],a:3}
+],
+midterm_2024: [
+{q:"Indirect obstetric deaths are those resulting from previous existing disease or disease that developed:",o:["Before pregnancy and which was not due to direct obstetric causes","During pregnancy and which was not due to direct obstetric causes","During pregnancy and which was due to direct obstetric causes","During pregnancy and which was not due to indirect obstetric causes"],a:1},
+{q:"Mrs. Hoda attended at the labor and delivery section with a diagnosis of LOA. This diagnosis means that:",o:["Attitude is flexion, presenting part is breech and denominator is the sacrum","Attitude is semi-extension, presenting part is brow and denominator is forehead","Attitude is complete extension, presenting part is face and denominator is mentum","Attitude is flexion, presenting part is vertex and denominator is occiput"],a:3},
+{q:"Normal labor: It is spontaneous expulsion of:",o:["Mature viable fetus","Fetus presenting by vertex","Fetus without episiotomy","A and B are true"],a:3},
+{q:"Anteverted uterus:",o:["The fundus is tilted forward. It is considered as the normal position: The angle between vagina and cervix is about 90 degrees","The uterus slightly bends forward. It is considered as the normal position","The fundus tilted backward","The uterus bending backward"],a:0},
+{q:"Obstetric conjugate:",o:["10.5cm. From sacral promontory to few millimeter below the superior margin of symphysis pubis","11cm. From sacral promontory to superior margin of symphysis pubis","12.5cm. From sacral promontory to inferior margin of symphysis pubis","12.5cm. From sacroiliac joint to contralateral iliopectineal eminence"],a:0},
+{q:"Prenatal visits during week 36-40 are routinely scheduled:",o:["Monthly","Weekly","Every 2 weeks","As needed"],a:1},
+{q:"A multigravida is a woman:",o:["In labor with or having born her first child","Pregnant for the first time","In labor with or having born her second or subsequent child","Who has been pregnant several times"],a:3},
+{q:"In the later part of the 3rd trimester, the mother may experience shortness of breath. This complaint explained as:",o:["A normal occurrence in pregnancy because the fetus is using more oxygen","The fundus of the uterus is high pushing the diaphragm upwards","The woman is having allergic reaction to the pregnancy and its hormones","The woman may be experiencing complication of pregnancy"],a:1},
+{q:"Absorption of iron is increased by:",o:["Vitamin c","Calcium products","Fresh fruits","None of the above"],a:0},
+{q:"If a pregnant woman's Last Menstrual Period (LMP) was on 23/03/2020, what would her Estimated Date of Delivery (EDD) be?",o:["30/12/2020","01/12/2019","24/12/2020","01/01/2019"],a:0},
+{q:"Danger signs of pregnancy are the following EXCEPT:",o:["Persistent abdominal pain","Severe & persistent vomiting","Sudden gush of fluid from vagina","Severe constipation"],a:3},
+{q:"The pregnant uterus reaches the umbilical level at:",o:["12 weeks","18 weeks","24 weeks","30 weeks"],a:2},
+{q:"The nurse is aware that an adaptation of pregnancy is an increased blood supply to the pelvic region that results in discoloration of the vaginal mucosa, which is known as:",o:["Hegar's sign","Chadwick's sign","Goodell's sign","Mackdonal's sign"],a:1},
+{q:"A nurse midwife is performing an assessment of a pregnant client and is assessing the client for the presence of ballottement. Which of the following would the nurse implement to test for the presence of ballottement?",o:["Auscultating for fetal heart sounds","Assessing the cervix for thinning","Initiating gentle upward tap on cervix","Palpating abdomen for fetal movement"],a:2},
+{q:"Which of the following is a positive sign of pregnancy?",o:["Fetal movement felt by mother","Positive pregnancy test","Positive ultrasound","Enlargement of the uterus"],a:1},
+{q:"The hormone responsible for a positive pregnancy test is:",o:["Estrogen","Progesterone","Human Chorionic Gonadotropin","Follicle Stimulating hormone"],a:2},
+{q:"The union of which of the following structures is responsible for the formation of the placenta:",o:["Deciduas vera & chorion frodosum","Chorionic frondosum & deciduas basalis","Amnion & chorion leave","Embryo & decidua capsularis"],a:1},
+{q:"Which of the following conditions is common in pregnant women in the 2nd trimester of pregnancy?",o:["Mastitis","Physiologic anemia","Respiratory acidosis","Physiologic edema"],a:1},
+{q:"Lowered Hemoglobin during normal pregnancy is a physiological finding. It's mainly due to:",o:["Low iron stores in all women","Increased plasma volume","Blood lost to the placenta","Decreased reticulocytosis"],a:1},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Oxytocin is too high","Progesterone level is high","Blood level of LH is too high","Endometrial wall is sloughed off"],a:2}
+],
+midterm_2022_t1: [
+{q:"The cervix becomes fully dilate at the end of the first stage of labour:",o:["True","False"],a:0},
+{q:"Pre mature rupture of membranes predisposes to infection:",o:["True","False"],a:0},
+{q:"An increase in the size of the foetus may delay the process of labour:",o:["True","False"],a:0},
+{q:"The sacrum is a triangular wedge shaped bone consisting of four vertebrae:",o:["True","False"],a:1},
+{q:"Frequency of micturition during early pregnancy is always a sign of urinary tract infection:",o:["True","False"],a:1},
+{q:"Prenatal visits during week 36-40 are routinely scheduled:",o:["Monthly","Weekly","Every 2 weeks","As needed"],a:1},
+{q:"A multigravida is a woman:",o:["In labor with or having born her first child","Pregnant for the first time","In labor with or having born her second or subsequent child","Who has been pregnant several times"],a:3},
+{q:"In the later part of the 3rd trimester, the mother may experience shortness of breath. This complaint maybe explained:",o:["A normal occurrence in pregnancy because the fetus is using more oxygen","The fundus of the uterus is high pushing the diaphragm upwards","The woman is having allergic reaction to the pregnancy and its hormones","The woman may be experiencing complication of pregnancy"],a:1},
+{q:"Absorption of iron is increased by:",o:["Vitamin c","Calcium products","Fresh fruits"],a:0},
+{q:"If a pregnant woman's Last Menstrual Period (LMP) was on 23/03/2020, what would her Estimated Date of Delivery:",o:["30/12/2020","24/12/2019","01/01/2019","01/12/2019"],a:0},
+{q:"Danger signs of pregnancy are the following EXCEPT:",o:["Persistent abdominal pain","Sever & persistent vomiting","Sudden gush of fluid from vagina","Sever constipation"],a:3},
+{q:"The pregnant uterus reach the umbilical level at:",o:["12 weeks","18 weeks","24 weeks","30 weeks"],a:2},
+{q:"The nurse is aware that an adaptation of pregnancy is an increased blood supply to the pelvic region that results in discoloration of the vaginal mucosa, which is known as:",o:["Hegar's sign","Goodell's sign","Chadwick's sign","Mckdonal's sign"],a:2},
+{q:"A nurse midwife is performing an assessment of a pregnant client and is assessing the client for the presence of ballottement. Which of the following would the nurse implement to test for the presence of ballottement?",o:["Auscultating for fetal heart sounds","Palpating the abdomen for fetal movement","Assessing the cervix for thinning","Initiating a gentle upward tap on the cervix"],a:3},
+{q:"Which of the following is a positive sign of pregnancy?",o:["Fetal movement felt by mother","Enlargement of the uterus","positive pregnancy test","positive ultrasound"],a:3},
+{q:"The hormone responsible for a positive pregnancy test is:",o:["Estrogen","Progesterone","Human Chorionic Gonadotropin","Follicle Stimulating hormone"],a:2},
+{q:"The union of which of the following structures is responsible for the formation of the placenta:",o:["chorionic frondosum & deciduas basalis","amnion & chorion leave","embryo & decidua capsularis","deciduas vera & chorion frodosum"],a:0},
+{q:"Which of the following conditions is common in pregnant women in the 2nd trimester of pregnancy?",o:["Mastitis","Respiratory acidosis","Physiologic anemia","Physiologic edema"],a:2},
+{q:"Lowered Hemoglobin during normal pregnancy is a physiological finding. It's mainly due to:",o:["low iron stores in all women","Increased plasma volume","Blood lost to the placenta","Decreased reticulocytosis"],a:1},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Oxytocin is too high","Blood level of LH is too high","Progesterone level is high","Endometrial wall is sloughed off"],a:1}
+],
+
+// ===== ميدترم 2027 - جاهز لإضافة الأسئلة =====
+mt2027: [
+{q:"A 28-year-old woman at 26 weeks of gestation complains of dizziness, nausea, and sweating when lying flat on her back during an ultrasound examination. Her symptoms improve when she turns onto her side. What is the most likely cause of her symptoms?",o:["Hypovolemia due to anemia","Compression of the inferior vena cava","Increased vagal tone","Pulmonary embolism"],a:1},
+{q:"A 26-year-old woman reports that her menstrual cycle lasts 28 days. Ovulation occurs normally. On which day is ovulation most likely to occur?",o:["Day 7","Day 10","Day 14","Day 21"],a:2},
+{q:"A woman's ovum was released from the ovary but was not fertilized. What hormonal change directly leads to menstruation?",o:["Increase in progesterone","Increase in estrogen","Decrease in FSH","Decrease in estrogen and progesterone"],a:3},
+{q:"A 24-year-old woman undergoes hormonal testing. High progesterone levels are detected. Which structure is most likely responsible for this hormone secretion?",o:["Graafian follicle","Corpus luteum","Corpus albicans","Anterior pituitary"],a:1},
+{q:"A 30-year-old woman complains of breast tenderness, bloating, and mood swings that resolve once menstruation begins. These symptoms are most consistent with:",o:["Menorrhagia","Dysmenorrhea","Premenstrual syndrome","Amenorrhea"],a:2},
+{q:"A 24-year-old woman presents with missed periods for 6 weeks, nausea in the morning, breast tenderness, and increased urinary frequency. She has regular menstrual cycles and is otherwise healthy. Which of the following findings best classifies her current condition?",o:["Positive signs of pregnancy","Probable signs of pregnancy","Presumptive signs of pregnancy","Diagnostic confirmation of pregnancy"],a:2},
+{q:"A nurse is assisting in performing an assessment on a client who suspects that she is pregnant. Which of the following is a probable sign of pregnancy?",o:["Nausea and vomiting","Fetal heart rate detected by nonelectric device","Outline of the fetus via radiography or ultrasound","Chadwick's sign"],a:3},
+{q:"The union of which of the following structures is responsible for the formation of placenta:",o:["amnion & chorion leave","chorionic frondosum & deciduas basalis","embryo & decidua capsularis","deciduas vera & chorion frodosum"],a:1},
+{q:"Which of the following statements is true:",o:["both decidua & trophoblast are maternal origin","neither decidua nor trophoblast are maternal origin","trophoblast is of fetal origin","decidua is of fetal origin"],a:2},
+{q:"The ovum is surrounded by:",o:["Amnion only","Chorion only","Zona pellucida and corona radiata"],a:2},
+{q:"A pregnant woman at 22 weeks gestation has a blood pressure of 100/60 mmHg. She is asymptomatic and has no previous history of hypertension. What is the best explanation for this finding?",o:["Reduced cardiac output","Increased estrogen causing vasoconstriction","Decreased peripheral vascular resistance","Pathological hypotension"],a:2},
+{q:"During antenatal counseling, a nurse explains that cardiac output increases during pregnancy. Which physiological change contributes most to this increase?",o:["Increased systemic vascular resistance","Decreased heart rate","Increased stroke volume and heart rate","Decreased blood volume"],a:2},
+{q:"What results would you find if you were to take an arterial blood gas during a typical pregnancy?",o:["Compensated metabolic acidosis","Metabolic alkalosis","Compensated respiratory alkalosis","Respiratory acidosis"],a:2},
+{q:"What is the major cause of the decrease in residual volume in a pregnant woman?",o:["Increased respiratory rate","Increase of the overall vital capacity","Elevation of the diaphragm","Estrogen and progesterone hormonal interactions"],a:2},
+{q:"A pregnant woman complains of episodes of hypoglycemia between meals, especially in late pregnancy. This occurs mainly because:",o:["Increased maternal insulin sensitivity","Continuous glucose utilization by the fetus","Decreased placental hormone production","Reduced basal metabolic rate"],a:1},
+{q:"A woman dies during pregnancy or within 42 days after the end of pregnancy. This is defined as:",o:["Perinatal mortality","Maternal mortality","Neonatal mortality","Infant mortality"],a:1},
+{q:"Maternal mortality ratio is calculated per:",o:["1,000 live births","10,000 live births","100,000 live births","1,000 women"],a:2},
+{q:"A woman dies from postpartum hemorrhage. This death is classified as:",o:["Indirect obstetric death","Coincidental death","Direct obstetric death","Late maternal death"],a:2},
+{q:"A pregnant woman dies in a car accident. This is considered:",o:["Direct obstetric death","Indirect obstetric death","Coincidental/accidental death","Late maternal death"],a:2},
+{q:"A woman dies more than 42 days but less than one year after pregnancy due to pregnancy-related causes. This is:",o:["Direct obstetric death","Indirect obstetric death","Late maternal death","Perinatal death"],a:2},
+{q:"Which of the following is part of the bony pelvis?",o:["Sacrum","Clitoris","Ovary","Vagina"],a:0},
+{q:"The pelvis functions are:",o:["Support the trunk","Protect pelvic organs","Provide attachment for muscles","All answers are true"],a:3},
+{q:"The true pelvis is located:",o:["Above the pelvic brim","Below the pelvic brim","At the level of the umbilicus","In the abdomen"],a:1},
+{q:"Which structure forms the posterior wall of the pelvis?",o:["Pubic bone","Sacrum","Ischium","Coccyx"],a:1},
+{q:"The female pelvis compared to the male pelvis is:",o:["Narrower","Deeper","Broader and shallower","Heavier"],a:2},
+{q:"Primigravida with 6 cm dilatation, contractions every 3 min lasting 60 sec. Which phase?",o:["Latent phase","Active phase","Transition phase","Second stage"],a:1},
+{q:"Irregular pains relieved by analgesics with no dilatation. Diagnosis?",o:["True labor","Precipitate labor","False labor","Prolonged labor"],a:2},
+{q:"Multiparous delivers 2 hrs after onset. Classified as?",o:["Prolonged labor","Normal labor","Precipitate labor","Dystocia"],a:2},
+{q:"Most reliable sign of placental separation?",o:["Urge to push","Gushing of blood","Cervical dilatation","Strong contractions"],a:1},
+{q:"What is the recommended frequency of antenatal visits between 28 to 36 weeks of pregnancy?",o:["Every week","Every 4 weeks","Every 2 weeks","Twice a month"],a:2},
+{q:"Which of the following is considered normal blood pressure reading during antenatal visits?",o:["120/80 mmHg","135/85 mmHg","140/90 mmHg","110/70 mmHg"],a:0},
+{q:"What is the purpose of calculating the Expected Date of Delivery (EDD) using Naegele's rule?",o:["To determine the sex of the baby","To identify malpresentation","To estimate gestational age","To assess fetal movement"],a:2},
+{q:"Which vitamin is universally recommended to be taken before pregnancy to help prevent major birth defects of the baby's brain and spine?",o:["Vitamin C","Folic acid","Vitamin D","Vitamin B12"],a:1},
+{q:"Absorption of iron is improved by:",o:["Tea","Coffee","Vitamin C","Calcium"],a:2},
+{q:"Which of the following the Objectives of Antenatal Care?",o:["To ensure that the pregnant woman and her fetus are in the health","To prepare the woman for labor, lactation and care of her infant","To early detection and treat any complication for the mother or the fetus","All of the above"],a:3},
+{q:"Danger signs of pregnancy are the following EXCEPT:",o:["Persistent abdominal pain","Sever & persistent vomiting","Sudden gush of fluid from vagina","Sever constipation"],a:3},
+{q:"The pregnant uterus reach the umbilical level at:",o:["12 weeks","18 weeks","24 weeks","30 weeks"],a:2},
+{q:"If a pregnant woman's Last Menstrual Period (LMP) was on 23/03/2026, what would her Estimated Date of Delivery (EDD) be?",o:["30/12/2026","24/12/19","01/01/2027","01/12/19"],a:0},
+{q:"Antenatal care is defined as:",o:["Care during labor only","Planned care from conception till birth","Care after delivery","Emergency obstetric care"],a:1},
+{q:"Average total weight gain during pregnancy is:",o:["8 kg","10 kg","12 kg","15 kg"],a:2}
+],
+
+// ===== كويزات =====
+quiz_2026_t1: [
+{q:"During which cycle day of a typical 28-day menstrual cycle does the follicular phase occur?",o:["Cycle days 7-14","Cycle days 14-28","Cycle days 1-6","Cycle days 1-13"],a:3},
+{q:"The pelvis serves mainly to:",o:["Store urine","Regulate hormones","Aid in respiration","Support and protect reproductive and pelvic organs"],a:3},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Oxytocin is too high","Blood level of LH is too high","Progesterone level is high","Endometrial wall is sloughed off"],a:1},
+{q:"The pelvis is composed of:",o:["Two hip bones and one femur","Two innominate bones, sacrum, and coccyx","One sacrum and two ischial bones","Two ilium bones and one coccyx"],a:1},
+{q:"The pelvic type that is heart-shaped and typical of males is:",o:["Gynecoid","Android","Anthropoid","Platypelloid"],a:1},
+{q:"The point of union of two pubic bones is called:",o:["Iliac crest","Ischial spine","Symphysis pubis","Pubic tubercle"],a:2},
+{q:"A nursing instructor is conducting lecture and is reviewing the functions of the female reproductive system. She asks Ahmed to describe the follicle-stimulating hormone and the luteinizing hormone. Ahmed accurately responds by stating that:",o:["FSH and LH are released from the anterior pituitary gland","FSH and LH are secreted by the corpus luteum of the ovary","FSH and LH are secreted by the adrenal glands","FSH and LH stimulate the formation of breast milk"],a:0},
+{q:"The most correct sequence of early development following fertilization is:",o:["Zygote, morula, blastocyst","Oocyte, zygote, morula, blastocyst","Zygote, conceptus, blastocyst","Polar bodies, zygote, conceptus, blastocyst"],a:0},
+{q:"Which of the following statements is true:",o:["both decidua & trophoblast are maternal origin","neither decidua nor trophoblast are maternal origin","trophoblast is of fetal origin","decidua is of fetal origin"],a:2},
+{q:"Pelvic deviation can lead to:",o:["Shortened labor","Increased fertility","Cephalopelvic disproportion (CPD)","Normal labor progress"],a:2}
+],
+quiz_2026_t2: [
+{q:"Which of the following statements accurately describes the function of the Foramen ovale in fetal circulation?",o:["It connects the umbilical vein to the inferior vena cava","It is an opening in the inter-atrial septum allowing blood flow between the right and left atria","It connects the pulmonary trunk to the descending aorta, bypassing the fetal lungs","It carries oxygenated blood from the placenta to the fetus"],a:1},
+{q:"A 34-week pregnant woman asks how oxygen reaches her baby. As the nurse explains fetal circulation, which structure is identified as responsible for carrying oxygenated blood from the placenta to the fetus?",o:["Ductus arteriosus","Foramen ovale","Umbilical vein","Umbilical artery"],a:2},
+{q:"A mother is concerned after reading that her baby doesn't use its lungs in the womb. The nurse reassures her and explains that this structure diverts blood from the pulmonary artery to the aorta:",o:["Foramen ovale","Ductus venosus","Ductus arteriosus","Right ventricle"],a:2},
+{q:"A full-term newborn is delivered in a cool delivery room. After birth, the baby is placed on a cold metal weighing scale without any covering or barrier. Shortly afterward, the baby begins to show signs of cold stress. Which method of heat loss is most responsible for the newborn's condition in this scenario?",o:["Evaporation","Convection","Radiation","Conduction"],a:3},
+{q:"A newborn is delivered vaginally and immediately placed under a warmer. However, the baby is left wet with amniotic fluid for several minutes before being dried. Shortly after, the baby develops signs of cold stress such as cool skin and increased respiratory effort. Which method of heat loss is most likely responsible for the newborn's condition?",o:["Convection","Radiation","Evaporation","Conduction"],a:2},
+{q:"Components of the partograph:",o:["fetal condition","progress of labour","maternal condition","all of the above"],a:3},
+{q:"All are Signs of fetal distress EXCEPT:",o:["Bradycardia decrease heart rate less than 100 b/min","Passage of meconium stained with amniotic fluid in cephalic presentation","Passage of meconium stained with amniotic fluid in breech presentation","Excessive formation of caput succedaneum"],a:2},
+{q:"Danger signs during labor includes all of the following EXCEPT:",o:["Increased maternal blood pressure","Prolonged uterine contraction","Reassuring FHR patterns","Increased temperature"],a:2},
+{q:"All are preferred Maternal positions during first stage of labour EXCEPT:",o:["side-lying (lateral) position","Supine and sitting positions","Walking position","Squatting position"],a:1},
+{q:"The nurse should help the mother to push down with each contraction at the time of:",o:["Engagement","lightening","Crowning","rest period of uterine contraction"],a:2}
+],
+quiz_2025_t2: [
+{q:"Failure by woman or family to recognize signs and deity in seeking care, contributed to 30% of all maternal deaths:",o:["False","True"],a:1},
+{q:"Reproductive age is ranged from:",o:["19-45 YEAR","20-25 YEAR","30-35 YEAR","18-40 YEAR"],a:0},
+{q:"Severe bleeding/haemorrhage:",o:["35% from percentages of direct","20% from percentages of direct causes","30% from percentages of direct causes","25% from percentages of direct"],a:3},
+{q:"Poor quality antenatal care of maternal deaths:",o:["False","True"],a:1},
+{q:"Infections is considered:",o:["30% from percentages of direct causes","15% from percentages of direct causes","25% from percentages of direct causes","35% from percentages of direct causes"],a:1},
+{q:"Avoidable factors of Maternal Mortality is:",o:["Postnatal factors","Health provider factors","Labour factor","All answers are true"],a:3},
+{q:"Shortage of blood contributed to 16% of maternal deaths especially Hemorrhage, ruptured uterus & Complications of Caesarean section:",o:["False","True"],a:1},
+{q:"Assessment: History taking, physical examination is:",o:["All answers are true","Post partum care element","Delivery care element","Antenatal care element"],a:3},
+{q:"Lack of antenatal care contributed to 19% of maternal deaths:",o:["True","False"],a:0},
+{q:"Lack of drugs, supplies, and equipment in health facilities contributed to 6% of maternal deaths:",o:["True","False"],a:0},
+{q:"Meconium in breech presentation is one of the fetal distress signs:",o:["False","True"],a:0},
+{q:"The relationship between the long axis of fetus to the long axis of mother is termed as position:",o:["False","True"],a:0},
+{q:"The first stage of labour is termed as dilation:",o:["False","True"],a:1},
+{q:"Nausea & vomiting is one of the sure signs of pregnancy:",o:["False","True"],a:0},
+{q:"The widest diameter of the female pelvic outlet is the anterio posterior:",o:["False","True"],a:0}
+],
+quiz_2024: [
+{q:"Which one of all the following not from the hip bone construction:",o:["Coccyx","Ischium","Ilium","Pubis"],a:0},
+{q:"The Gynecoid pelvis has:",o:["Long oval brim","Heart shaped brim","Round brim","Kidney shaped brim"],a:2},
+{q:"Ante-verted uterus:",o:["The fundus is tilted forward. It is considered as the normal position: The angle between vagina and cervix is about 90 degree","The uterus slightly bends forward. It is considered as the normal position","The fundus bending backward","The fundus tilted backward"],a:0},
+{q:"Obstetric conjugate:",o:["10.5cm. From sacral promontory to few millimeter below the superior margin of symphysis pubis","12.5cm. From sacroiliac joint to contralateral iliopectineal eminence","11cm. From sacral promontory to superior margin of symphysis pubis","12.5cm. From sacral promontory to inferior margin of symphysis pubis"],a:0},
+{q:"Platypeloid pelvis shape is:",o:["Kidney","Oval","Heart","Angular"],a:0},
+{q:"Normal labour is spontaneous expulsion of the following:",o:["Mature viable fetus","Fetus presenting by vertex","Fetus without episiotomy","A and B are true"],a:3},
+{q:"Prolonged labour that lasts more than ___ Hrs:",o:["10","12","14","24"],a:3},
+{q:"Initial (Latent) Phase: Contractions comes every ___ minutes:",o:["10-15","5-7","5-8","5-9"],a:0},
+{q:"Platypelloid – flat pelvis is ___ shaped:",o:["Kidney","Oval","Heart","Wedged and angular"],a:0},
+{q:"External Os – small round opening at the lower end of the endocervical canal: It is ___ after birth:",o:["Slit-like","Round","Circle","All of the above are false"],a:0}
+],
+
+// ===== كويزات 2027 - جاهز لإضافة الأسئلة =====
+qz2027: [
+{q:"A 28-year-old woman at 26 weeks of gestation complains of dizziness, nausea, and sweating when lying flat on her back during an ultrasound examination. Her symptoms improve when she turns onto her side. What is the most likely cause of her symptoms?",o:["Hypovolemia due to anemia","Compression of the inferior vena cava","Increased vagal tone","Pulmonary embolism"],a:1},
+{q:"A pregnant woman at 22 weeks gestation has a blood pressure of 100/60 mmHg. She is asymptomatic and has no previous history of hypertension. What is the best explanation for this finding?",o:["Reduced cardiac output","Increased estrogen causing vasoconstriction","Decreased peripheral vascular resistance","Pathological hypotension"],a:2},
+{q:"A 22-year-old woman has a regular 28-day menstrual cycle. She presents on day 13 of her cycle with thin, clear, stretchy cervical mucus. The cervical mucus change indicates that she is:",o:["In the luteal phase","Experiencing menstruation","Near ovulation","In the ischemic phase"],a:2},
+{q:"In a lecture on menstrual cycle, the nurse plans to include the fact that ovulation occurs when the:",o:["Oxytocin is too high","Blood level of LH is too high","Progesterone level is high","Endometrial wall is sloughed off"],a:1},
+{q:"Which structure is the primary site of fertilization in the female reproductive system?",o:["Uterine cavity","Ampulla of the fallopian tube","Cervix","Ovarian follicle"],a:1},
+{q:"Which of the following is the main function of the cervix during pregnancy?",o:["Producing estrogen to maintain the pregnancy","Acting as a barrier that stays closed to protect the fetus","Storing the fertilized ovum until implantation","Supplying nutrients directly to the embryo"],a:1},
+{q:"According to the WHO, the leading direct cause of maternal death worldwide is:",o:["Obstructed labor","Severe postpartum hemorrhage","Unsafe abortion","Puerperal sepsis"],a:1},
+{q:"What is the recommended frequency of antenatal visits between 28 to 36 weeks of pregnancy?",o:["Every week","Every 4 weeks","Every 2 weeks","Twice a month"],a:2},
+{q:"What is the purpose of calculating the Expected Date of Delivery (EDD)?",o:["To determine the sex of the baby","To identify malpresentation","To estimate gestational age and due date","To assess fetal movement"],a:2},
+{q:"Which supplementation is universally recommended to be taken before pregnancy to help prevent major birth defects of the baby's brain and spine?",o:["Vitamin C","Folic acid","Vitamin D","Vitamin B12"],a:1},
+{q:"Which of the following promotes healing of perineal laceration:",o:["Frequent douching","Adequate protein intake","Suppressing lochia","Using calcium powder"],a:1},
+{q:"The best method for Breast care:",o:["Wash with soap only","Avoiding milk expression","Wash by warm water only","Using tight bra"],a:2},
+{q:"Ultrasound in pregnancy helps to:",o:["Treating anemia","Estimate gestational age","Reduce pain","Increase fetal movement"],a:1},
+{q:"The normal fetal heart rate is:",o:["60–100 bpm","100–120 bpm","120–160 bpm","160–200 bpm"],a:2},
+{q:"Absence of fetal movements for 48 hours may indicate:",o:["Normal fetal sleep","Multiple pregnancy","Intrauterine fetal death","Excess lochia"],a:2},
+{q:"Obesity during pregnancy increases risk of:",o:["Anemia","Gestational diabetes","Hypotension","Weight loss"],a:1},
+{q:"Urine testing during pregnancy detects:",o:["Calcium and Iron","Protein and sugar","Sodium","Vitamins"],a:1},
+{q:"Fetal kick count is considered normal when the woman feels........... in 12 hours:",o:["5 movements","8 movements","10 movements","15 movements"],a:2},
+{q:"Hemoglobin level less than 11 g/dL in pregnancy indicates:",o:["Normal condition","Polycythemia","Anemia","Dehydration"],a:2},
+{q:"Health education during antenatal period mainly aims to:",o:["Increase hospital stay","Promote healthy pregnancy and safe delivery","Reduce clinic visits","Encourage operative delivery"],a:1}
+],
+// ===== بنوك الأسئلة =====
+dr_hala: [
+{q:"POP must take pill:",o:["Weekly","Only during fertile days","Any time daily","At the same time daily"],a:3},
+{q:"Least effective in obese women:",o:["Copper IUD","Progestin-only pills","Vaginal patch","Implant"],a:2},
+{q:"Breastfeeding exclusively 2mo PP — appropriate method:",o:["Transdermal patch","Progestin-only pills","Vaginal ring","Combined oral pills"],a:1},
+{q:"COCP user with severe leg pain, swelling, redness — suspect:",o:["Normal side effect","Mild estrogen reaction","Deep vein thrombosis","Breakthrough bleeding"],a:2},
+{q:"No daily action, unrelated to intercourse — best option:",o:["Diaphragm","Injectable contraceptive","Oral pills","Condom"],a:1},
+{q:"Nausea & breast tenderness after COCPs classified as:",o:["Minor side effects","Major side effects","Complications","Contraindications"],a:0},
+{q:"History of breast cancer — strictly contraindicated:",o:["Diaphragm","Hormonal pills","Copper IUD","Condom"],a:1},
+{q:"Warning sign in IUD users indicating acute infection:",o:["Light spotting","Shortened strings","Fever and abnormal discharge","Mild back pain"],a:2},
+{q:"Heavy menstrual bleeding after IUD insertion:",o:["Infection","Normal pregnancy sign","Contraindication","IUD complication"],a:3},
+{q:"Works mainly by thickening cervical mucus:",o:["Calendar method","Progestin-only pill","Copper IUD","Vasectomy"],a:1},
+{q:"Emergency contraception 3 days ago — highest efficacy:",o:["Diaphragm","Vaginal ring","Copper IUD","Combined pills daily"],a:2},
+{q:"BBT method — avoid unprotected intercourse until:",o:["Third day after temperature rise","Ovulation day only","Temperature drops","Menstruation starts"],a:0},
+{q:"Localized skin irritation, erythema, itching — responsible method:",o:["Patch","Injectable","Implant","IUD"],a:0},
+{q:"Long-acting continuous contraception 3-5 years:",o:["POP","Depo-Provera","Norplant","Vaginal ring"],a:2},
+{q:"Primary non-contraceptive advantage of barrier methods:",o:["Hormonal regulation","No coital relation","STI protection","Long term protection"],a:3},
+{q:"Contraception immediately after uncomplicated spontaneous abortion:",o:["Delay all","Immediate IUD insertion","POP after 6 weeks","Calendar method"],a:1},
+{q:"Primary clinical advantage of IUDs:",o:["Prevents STDs","Causes hormonal effects","Needs trained provider","Safe during breastfeeding"],a:3},
+{q:"Device/practice to decrease risk of conceiving:",o:["Birth control","Family planning","Infertility","Contraception"],a:0},
+{q:"Behavioral contraceptive method:",o:["COCPs","Withdrawal (coitus interruptus)","POPs","Norplant Implants"],a:1},
+{q:"Vaginal ring left in place before removal:",o:["Five weeks","Four weeks","Two weeks","Three weeks"],a:3},
+{q:"Copper ions prevent pregnancy by:",o:["Suppressing gonadotropins","Blocking fallopian tubes","Reducing sperm motility & viability","Thickening cervical mucus"],a:2},
+{q:"Vaginal ring delivers hormones by:",o:["Mechanically blocking cervix","Continuous sustained local hormone release","Weekly injection","Daily oral intake"],a:1},
+{q:"Copper T 380A duration before replacement:",o:["10 years","5 years","3 years","8 years"],a:0},
+{q:"Highest continuation rate due to passive nature:",o:["Spermicidal foams","IUD","OCPs","Male Condoms"],a:1},
+{q:"Diabetic >35yr safest hormonal choice:",o:["Progestin-only pills","Combined ring","Transdermal patch","Combined oral pills"],a:0},
+{q:"IUD user with acute lower abd pain, temp 38.5°C, purulent discharge — suspect:",o:["Device expulsion","Pelvic inflammatory disease","Ectopic pregnancy","Normal adaptation"],a:1},
+{q:"Insertion site for subdermal implant:",o:["Deep IM gluteal","Upper inner aspect of non-dominant arm","Subcutaneous thigh","Anterior abdominal wall"],a:1},
+{q:"Confirm successful vasectomy:",o:["Physical palpation","Microscopic semen analysis","Serum testosterone","Post-op ultrasound"],a:1},
+{q:"Forgot 2 consecutive active pills — instruction:",o:["Take all placebo immediately","Double dose rest of month","Take most recent missed pill, continue pack, backup 7 days","Discard pack, wait next cycle"],a:2}
+],
+dr_lawaz: [
+{q:"A mother is concerned after reading that her baby doesn't use its lungs in the womb. The nurse reassures her and explains that this structure diverts blood from the pulmonary artery to the aorta:",o:["Foramen ovale","Ductus arteriosus","Ductus venosus","Right ventricle"],a:1},
+{q:"A neonate is born with persistent circulation through the ductus arteriosus. Which condition is most likely present?",o:["Increased blood flow to lungs","Decreased cardiac output","Oxygen-rich blood bypassing the lungs","Deoxygenated blood circulating to brain"],a:0},
+{q:"A nurse is assessing a newborn and notes cyanosis. The physician suspects a defect in fetal circulation closure. Which structure is likely still open if blood is shunting from right to left atrium?",o:["Ductus venosus","Foramen ovale","Ductus arteriosus","Pulmonary artery"],a:1},
+{q:"When does the functional closure of the Ductus arteriosus?",o:["10-15 hours after birth","2-3 weeks after birth","6 months/one year after birth","With the clamping of the cord"],a:0},
+{q:"When does the anatomical closure of the Ductus arteriosus?",o:["10-15 hours after birth","2-3 weeks after birth","6 months/one year after birth","With the clamping of the cord"],a:1},
+{q:"When does the functional closure of the Ductus venosum?",o:["10-15 hours after birth","2-3 weeks after birth","6 months/one year after birth","With the clamping of the cord"],a:3},
+{q:"What happens to the umbilical arteries after birth?",o:["They become the umbilical veins","They become the umbilical ligaments","They become the ductus veno","They become the foramen ovale"],a:1},
+{q:"Which shunt closes functionally with the clamping of the cord?",o:["Ductus venosus","Foramen ovale","Ductus arteriosus","All of the above"],a:0},
+{q:"What is the new name of the ductus arteriosus after birth?",o:["Ligamentum venosum","Fossa ovalis","Ligamentum arteriosum","Umbilical ligament"],a:2},
+{q:"Which of the following structures is responsible for carrying oxygenated Blood from the placenta to the fetus?",o:["Umbilical arteries","Umbilical vein","Ductus venosus","Foramen ovale"],a:1},
+{q:"Which of the following shunts allows blood to bypass the liver in the fetus?",o:["Ductus venosus","Foramen ovale","Ductus arteriosus","Ligamentum venosum"],a:0},
+{q:"Which of the following is NOT a physiological difference between fetal and adult circulation?",o:["The presence of a ductus arteriosus in the featus","The higher concentration of fetal hemoglobin","The presence of a foramen ovale in the fetus","The higher blood pressure in the fetal circulation"],a:3},
+{q:"After birth, the foramen ovale typically:",o:["Remains open","Becomes the ductus arteriosus","Continues to shunt blood from the right","Closes and becomes the fossa ovalis atrium to the left atrium"],a:3},
+{q:"A full-term newborn is delivered in a cool delivery room. After birth, the baby is placed on a cold metal weighing scale without any covering or barrier. Shortly afterward, the baby begins to show signs of cold stress. Which method of heat loss is most responsible for the newborn's condition in this scenario?",o:["Evaporation","Convection","Radiation","Conduction"],a:3},
+{q:"A newborn is delivered vaginally and immediately placed under a warmer. However, the baby is left wet with amniotic fluid for several minutes before being dried. Shortly after, the baby develops signs of cold stress such as cool skin and increased respiratory effort. Which method of heat loss is most likely responsible for newborn's condition?",o:["Convection","Radiation","Evaporation","Conduction"],a:2},
+{q:"Which of the following is not an effective way to prevent heat loss by convection in a newborn immediately after birth?",o:["Keeping the newborn out of drafts","Placing the newborn in a cold surface","Keeping a preterm neonate in an incubator","Maintenance warm environmental temperature"],a:1},
+{q:"A student nurse asks when the ductus venosus closes. The instructor explains it usually:",o:["Immediately after the first breath","Within minutes of birth","At the time of umbilical cord clamping","Several days after birth"],a:3},
+{q:"While observing fetal ultrasound, the technician notes oxygenated blood bypassing the fetal liver. Through which structure does this blood flow?",o:["Ductus arteriosus","Ductus venosus","Umbilical artery","Portal vein"],a:1},
+{q:"When does the anatomical closure of the foramen ovale occur?",o:["1-2 hours after birth","2-3 weeks after birth","6 months one year after birth","With the clamping of the cord"],a:2},
+{q:"When does the functional closure of the foramen ovale occur?",o:["1-2 hours after birth","2-3 weeks after birth","6 months one year after birth","With the clamping of the cord"],a:0},
+{q:"Which of the following statements accurately describes the role of the placenta during fetal life?",o:["The placenta produces deoxygenated blood for the fetus","The placenta acts as a barrier between the mother and fetus, preventing any exchange of substances","The placenta allows for the exchange of nutrients, oxygen, and waste products between the mother & fetus","The placenta is responsible for the development of the fetal nervous system"],a:2},
+{q:"How does fetal hemoglobin differ from adult hemoglobin?",o:["Fetal hemoglobin has a lower affinity for oxygen","Fetal hemoglobin has a higher concentration in the blood","Fetal hemoglobin is less efficient at carrying oxygen","Fetal hemoglobin is only found in the placenta"],a:1}
+]
+};
+
+// ============================================
+// 📂 هيكل الأقسام - الخانات جاهزة كلها
+// ============================================
+const categories = [
+{id:"finals",name:"الفاينلات (Finals)",icon:"🎓",subs:[
+{id:"finals_2026_t1",name:"فاينل 2026 (الترم الأول)",count:questionData.finals_2026_t1.length},
+{id:"finals_2025",name:"فاينل 2025",count:questionData.finals_2025.length},
+{id:"finals_2022_t2",name:"فاينل 2022 (الترم الثاني)",count:questionData.finals_2022_t2.length},
+{id:"finals_2021_t2",name:"فاينل 2021 (الترم الثاني)",count:questionData.finals_2021_t2.length}
+]},
+{id:"midterms",name:"الميدترمات السابقة",icon:"📝",subs:[
+{id:"midterm_2026_t1_g1",name:"ميدترم 2026 ترم أول - مجموعة 1",count:questionData.midterm_2026_t1_g1.length},
+{id:"midterm_2026_t1_g2",name:"ميدترم 2026 ترم أول - مجموعة 2",count:questionData.midterm_2026_t1_g2.length},
+{id:"midterm_2026_t2",name:"ميدترم 2026 ترم ثاني",count:questionData.midterm_2026_t2.length},
+{id:"midterm_2025_t2",name:"ميدترم 2025 ترم ثاني",count:questionData.midterm_2025_t2.length},
+{id:"midterm_2024",name:"ميدترم 2024",count:questionData.midterm_2024.length},
+{id:"midterm_2022_t1",name:"ميدترم 2022 ترم أول",count:questionData.midterm_2022_t1.length}
+]},
+{id:"quizzes",name:"الكويزات السابقة",icon:"📋",subs:[
+{id:"quiz_2026_t1",name:"كويز 2026 ترم أول",count:questionData.quiz_2026_t1.length},
+{id:"quiz_2026_t2",name:"كويز 2026 ترم ثاني",count:questionData.quiz_2026_t2.length},
+{id:"quiz_2025_t2",name:"كويز 2025 ترم ثاني",count:questionData.quiz_2025_t2.length},
+{id:"quiz_2024",name:"كويز 2024",count:questionData.quiz_2024.length}
+]},
+{id:"doctors",name:"بنوك الأسئلة المهمة",icon:"⭐",subs:[
+{id:"dr_hala",name:"أسئلة د. هالة",count:questionData.dr_hala.length},
+{id:"dr_lawaz",name:"أسئلة د. لواحظ",count:questionData.dr_lawaz.length}
+]},
+{id:"y2027",name:"أقسام 2027",icon:"📥",subs:[
+{id:"mt2027",name:"ميدترم 2027",count:questionData.mt2027.length},
+{id:"qz2027",name:"كويزات 2027",count:questionData.qz2027.length}
+]}
+];
+
+let pageHistory = ['welcomePage'];
+let currentQuiz = null;
+let correctCount = 0;
+let wrongCount = 0;
+let answeredCount = 0;
+
+function createStars(){
+const bg=document.getElementById('starsBg');
+for(let i=0;i<80;i++){
+const s=document.createElement('div');
+s.className='star';
+s.style.left=Math.random()*100+'%';
+s.style.top=Math.random()*100+'%';
+s.style.animationDelay=Math.random()*3+'s';
+s.style.width=s.style.height=(Math.random()*2+1)+'px';
+bg.appendChild(s);
+}}
+
+function createRays(){
+const rc=document.getElementById('lightRays');
+for(let i=0;i<12;i++){
+const r=document.createElement('div');
+r.className='ray';
+r.style.transform=`rotate(${i*30}deg)`;
+r.style.animationDelay=`${i*0.3}s`;
+rc.appendChild(r);
+}}
+
+function createGoldParticles(){
+const c=document.getElementById('goldParticles');
+for(let i=0;i<20;i++){
+const p=document.createElement('div');
+p.className='gold-particle';
+p.style.left=Math.random()*100+'%';
+p.style.animationDelay=Math.random()*8+'s';
+p.style.animationDuration=(Math.random()*4+6)+'s';
+p.style.width=p.style.height=(Math.random()*3+2)+'px';
+c.appendChild(p);
+}}
+
+function showPage(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+pageHistory.push(id);
+window.scrollTo({top:0,behavior:'instant'});
+document.documentElement.scrollTop=0;
+document.body.scrollTop=0;
+}
+
+function goBack(){
+if(pageHistory.length>1){
+pageHistory.pop();
+const prev=pageHistory[pageHistory.length-1];
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(prev).classList.add('active');
+window.scrollTo({top:0,behavior:'instant'});
+document.documentElement.scrollTop=0;
+document.body.scrollTop=0;
+}}
+
+function startJourney(){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById('categoriesPage').classList.add('active');
+pageHistory=['welcomePage','categoriesPage'];
+window.scrollTo(0,0);
+document.documentElement.scrollTop=0;
+document.body.scrollTop=0;
+}
+
+function renderMainCategories(){
+const c=document.getElementById('mainCategories');
+c.innerHTML='';
+categories.forEach(cat=>{
+const d=document.createElement('div');
+d.className='category-card';
+d.innerHTML=`<span class="category-icon">${cat.icon}</span><span class="category-name">${cat.name}</span><span class="category-arrow">◀</span>`;
+d.onclick=()=>openSubCategories(cat);
+c.appendChild(d);
+})}
+
+// ============================================
+// 🎯 الدالة الذكية - تتعامل تلقائياً مع الخانات
+// ============================================
+function openSubCategories(cat){
+document.getElementById('subPageTitle').textContent=cat.name;
+const c=document.getElementById('subCategoriesContainer');
+c.innerHTML='';
+cat.subs.forEach(sub=>{
+const qs=questionData[sub.id];
+// لو مفيش أسئلة أو array فاضي → عرض "قريباً"
+if(!qs || qs.length===0){
+const d=document.createElement('div');
+d.className='empty-section';
+d.innerHTML=`<span class="empty-icon">📭</span>${sub.name}<br><small>قريباً... ضيفي الأسئلة في الكود</small>`;
+c.appendChild(d);
+}else{
+// لو في أسئلة → عرض الخانة مع عدد الأسئلة
+const d=document.createElement('div');
+d.className='category-card';
+d.innerHTML=`<span class="category-icon">📄</span><span class="category-name">${sub.name}</span><span class="category-count">${qs.length} سؤال</span><span class="category-arrow">◀</span>`;
+d.onclick=()=>startQuiz(sub.id,sub.name);
+c.appendChild(d);
+}
+});
+showPage('subCategoriesPage');
+}
+
+function startQuiz(dataId,title){
+const qs=questionData[dataId];
+if(!qs||qs.length===0){
+alert('لا توجد أسئلة متاحة حالياً في هذا القسم!');
+return;
+}
+currentQuiz={questions:qs,total:qs.length,title:title};
+correctCount=0;wrongCount=0;answeredCount=0;
+document.getElementById('quizTitle').textContent=title;
+updateStats();
+updateProgress();
+renderQuestions(qs);
+document.getElementById('resultsBtn').style.display='none';
+showPage('quizPage');
+}
+
+function updateStats(){
+const rem=currentQuiz.total-answeredCount;
+document.getElementById('statRemaining').textContent=rem;
+document.getElementById('statCorrect').textContent=correctCount;
+document.getElementById('statWrong').textContent=wrongCount;
+}
+
+function updateProgress(){
+const pct=Math.round((answeredCount/currentQuiz.total)*100);
+document.getElementById('progressText').textContent=`${answeredCount} / ${currentQuiz.total} — ${pct}%`;
+document.getElementById('progressBar').style.width=pct+'%';
+}
+
+function renderQuestions(qs){
+const c=document.getElementById('questionsContainer');
+c.innerHTML='';
+qs.forEach((q,i)=>{
+const card=document.createElement('div');
+card.className='question-card';
+card.id='qcard-'+i;
+let optsHtml='<ul class="options-list">';
+q.o.forEach((opt,j)=>{
+optsHtml+=`<li class="option" id="opt-${i}-${j}" onclick="selectAnswer(${i},${j})">${String.fromCharCode(1575+j)}) ${opt}</li>`;
+});
+optsHtml+='</ul>';
+card.innerHTML=`<span class="q-number">${i+1}</span><span class="q-text">${q.q}</span>${optsHtml}`;
+c.appendChild(card);
+})}
+
+function selectAnswer(qIdx,optIdx){
+const q=currentQuiz.questions[qIdx];
+const card=document.getElementById('qcard-'+qIdx);
+if(card.classList.contains('answered-correct')||card.classList.contains('answered-wrong'))return;
+const options=card.querySelectorAll('.option');
+options.forEach(o=>o.classList.add('disabled'));
+if(optIdx===q.a){
+card.classList.add('answered-correct');
+document.getElementById('opt-'+qIdx+'-'+optIdx).classList.add('correct');
+correctCount++;
+triggerCelebration3D();
+}else{
+card.classList.add('answered-wrong');
+document.getElementById('opt-'+qIdx+'-'+optIdx).classList.add('wrong');
+document.getElementById('opt-'+qIdx+'-'+q.a).classList.add('correct');
+card.classList.add('shake');
+setTimeout(()=>card.classList.remove('shake'),500);
+wrongCount++;
+}
+answeredCount++;
+updateStats();
+updateProgress();
+if(answeredCount===currentQuiz.total){
+document.getElementById('resultsBtn').style.display='block';
+setTimeout(()=>{document.getElementById('resultsBtn').scrollIntoView({behavior:'smooth',block:'center'});},300);
+}}
+
+function triggerCelebration3D(){
+const cel=document.getElementById('celebration3d');
+cel.innerHTML='';
+const emojis=['🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋','🌸','⭐','🦋'];
+const animations=['explodeUp','flowSide','floatGentle'];
+for(let i=0;i<60;i++){
+const el=document.createElement('div');
+el.className='celeb-item';
+el.textContent=emojis[i % emojis.length];
+const leftPos=Math.random()*95;
+el.style.left=leftPos+'%';
+const size=26+Math.random()*8;
+el.style.fontSize=size+'px';
+const anim=animations[Math.floor(Math.random()*animations.length)];
+el.style.animation=`${anim} ${2.5+Math.random()*1.5}s ease-out forwards`;
+el.style.animationDelay=(Math.random()*0.4)+'s';
+el.style.opacity='0';
+cel.appendChild(el);
+}
+setTimeout(()=>{cel.innerHTML='';},4500);
+}
+
+function showResults(){
+const pct=Math.round((correctCount/currentQuiz.total)*100);
+document.getElementById('resultsScore').textContent=pct+'%';
+document.getElementById('resultsCircle').style.setProperty('--p',pct+'%');
+document.getElementById('resTotal').textContent=currentQuiz.total;
+document.getElementById('resCorrect').textContent=correctCount;
+document.getElementById('resWrong').textContent=wrongCount;
+document.getElementById('resPercent').textContent=pct+'%';
+let msg='';
+if(pct>=90)msg='🌟 أداء رائع. استمر على هذا المستوى المتميز!';
+else if(pct>=75)msg='💪 أداء جيد جداً! راجع الأسئلة اللي غلطت فيها وهتكون جاهز بالكامل.';
+else if(pct>=50)msg='📚 محتاج تراجع المحاضرة كويس. ركز على الأسئلة الغلط وحاول تفهمها قبل الامتحان.';
+else msg='⚠️ لازم تراجع المحاضرة من الأول. متستسلمش — كل مرة بتحاول بتتعلم أكتر!';
+document.getElementById('resultsMessage').textContent=msg;
+showPage('resultsPage');
+}
+
+createStars();
+createRays();
+createGoldParticles();
+renderMainCategories();
+</script>
+</body>
+</html>
